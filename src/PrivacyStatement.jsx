@@ -1,10 +1,9 @@
 import { CssBaseline, ThemeProvider } from "@mui/material";
-import { Box, Stack, Typography, Link, Paper } from "@mui/material";
+import { Box, Stack, Typography, Link } from "@mui/material";
 import { useTranslation } from 'react-i18next';
 
 import theme from "./theme/theme.jsx";
-
-import { githubPrivacyLink} from "./config.jsx";
+import HeroPaper from "./components/HeroPaper.jsx";
 
 export default function PrivacyStatement() {
 
@@ -18,72 +17,43 @@ export default function PrivacyStatement() {
 
     /*************************** Layout Building ***********************************/
 
-    /* Builds the subtitle part */
+    /* Builds the subtitle body */
     function createSubtitle() {
         return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flex" }}>
-                {/* Body */}
-                <Box sx={{ flexGrow: 1, display: "flex" }}>
-                    <Typography variant="paperBody" sx={{ p: 2 }}>
-                        {privacy?.values?.subtitle}
-                    </Typography>
-                </Box>
-            </Paper>
+            <Typography variant="body1" sx={{ p: 2 }}>
+                {privacy?.values?.subtitle}
+            </Typography>
         );
     }
 
-    /* Builds the Website part */
+    /* Builds the Website body */
     function createWebsite() {
         return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flex" }}>
-                {/* Body */}
-                <Stack direction="column" sx={{ height: "100%", flexGrow: 1 }}>
-                    <Typography variant="paperTitle" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.keys?.website}
-                    </Typography>
-                    <Typography variant="paperBody" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.values?.website}
-                    </Typography>
-                </Stack>
-            </Paper>
+            <Typography variant="body1" sx={{ p: 2, whiteSpace: 'pre-line' }}>
+                {privacy?.values?.website}
+            </Typography>
         );
     }
 
-    /* Builds the Hosting part */
+    /* Builds the Hosting body */
     function createHosting() {
         return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flex" }}>
-                {/* Body */}
-                <Stack direction="column" sx={{ height: "100%", flexGrow: 1 }}>
-                    <Typography variant="paperTitle" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.keys?.hosting}
-                    </Typography>
-                    <Typography variant="paperBody" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.values?.hosting}{' '}
-                        <Link href={githubPrivacyLink} target="_blank" rel="noopener noreferrer">
-                            {privacy?.values?.description}
-                        </Link>
-                        .
-                    </Typography>
-                </Stack>
-            </Paper>
+            <Typography variant="body1" sx={{ p: 2, whiteSpace: 'pre-line' }}>
+                {privacy?.values?.hosting}{' '}
+                <Link href={privacy?.values?.link} target="_blank" rel="noopener noreferrer">
+                    {privacy?.values?.description}
+                </Link>
+                .
+            </Typography>
         );
     }
 
-    /* Builds the International part */
+    /* Builds the International body */
     function createInternational() {
         return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flex" }}>
-                {/* Body */}
-                <Stack direction="column" sx={{ height: "100%", flexGrow: 1 }}>
-                    <Typography variant="paperTitle" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.keys?.international}
-                    </Typography>
-                    <Typography variant="paperBody" sx={{ p: 2, whiteSpace: 'pre-line' }}>
-                        {privacy?.values?.international}
-                    </Typography>
-                </Stack>
-            </Paper>
+            <Typography variant="body1" sx={{ p: 2, whiteSpace: 'pre-line' }}>
+                {privacy?.values?.international}
+            </Typography>
         );
     }
 
@@ -93,27 +63,31 @@ export default function PrivacyStatement() {
             <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', px: '10%' }}>
                 {/* Header */}
                 <Box component="header" sx={{ height: 150, display: "flex", justifyContent: "center", alignItems: "center" }}>
-                    <Typography variant="pageTitle" sx={{ whiteSpace: "nowrap" }}>
+                    <Typography variant="h3" sx={{
+                        fontWeight: 'bold', fontSize: {
+                            xs: 30,
+                            sm: 34,
+                            md: 38,
+                        }, whiteSpace: "nowrap",
+                    }}>
                         {privacy?.keys?.title}
                     </Typography>
                 </Box>
-
-                {/* Content */}
                 <Box component="main" sx={{ flex: 1 }}>
                     <Stack direction="column" spacing={2}>
                         {/* Subtitle */}
-                        {createSubtitle()}
+                        <HeroPaper body={createSubtitle()} />
                         {/* Website */}
-                        {createWebsite()}
+                        <HeroPaper title={privacy?.keys?.website} body={createWebsite()} />
                         {/* Hosting */}
-                        {createHosting()}
+                        <HeroPaper title={privacy?.keys?.hosting} body={createHosting()} />
                         {/* International */}
-                        {createInternational()}
+                        <HeroPaper title={privacy?.keys?.international} body={createInternational()} />
                     </Stack>
                 </Box>
                 {/* Footer */}
                 <Box component="footer" sx={{ height: 150, display: "flex", justifyContent: "flex-end", alignItems: "center" }}>
-                    <Typography variant="footerCaption">
+                    <Typography variant="caption" sx={{ fontSize: 16 }}>
                         {privacy?.values?.updated}
                     </Typography>
                 </Box>

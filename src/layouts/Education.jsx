@@ -1,15 +1,11 @@
-import { useMediaQuery, useTheme } from '@mui/material';
-import { Box, Stack, Typography, IconButton } from "@mui/material";
+import { useState } from "react";
+import { Box, Paper, Stack, Typography } from "@mui/material";
 import { useTranslation } from 'react-i18next';
 
-import DesktopCard from "../components/DesktopCard.jsx";
-import MobileCard from "../components/MobileCard.jsx";
-import {useMobileNavigation} from "../hooks/useSwipeNavigation.jsx";
+import ExtendableCard from "../components/ExtendableCard.jsx";
+import Tag from "../components/Tag.jsx";
 
-import ChevronLeftIcon from "@mui/icons-material/ChevronLeft";
-import ChevronRightIcon from "@mui/icons-material/ChevronRight";
-
-/* Builds the Education section layout */
+/* Builds the Education tab layout */
 export default function Education() {
 
     /*************************** Localisation ***********************************/
@@ -17,151 +13,127 @@ export default function Education() {
     /* Allows access to i18next JSON objects */
     const { t } = useTranslation();
 
-    /* Reads JSON experience object */
-    const educations = t("education", { returnObjects: true });
+    /* Reads JSON tags object */
+    const tagDefinitions = t("tags", { returnObjects: true });
 
-    /*************************** Configuration ***********************************/
+    /* Reads JSON education object */
+    const education = t("education", { returnObjects: true });
 
-    /* Allows access to the global theme */
-    const theme = useTheme();
+    /*************************** Layout Building ***********************************/
 
-    /* Stores whether layout is mobile or desktop */
-    const isMobile = useMediaQuery(theme.breakpoints.down('sm'));
-
-    /*************************** Mobile Navigation with Swipe ****************************************/
-
-    /* Get all educations */
-    const educationEntries = Object.entries(educations?.values || {});
-
-    /* Counts all experiences */
-    const total = educationEntries.length;
-
-    const {
-        safeIndex,
-        slideDirection,
-        handlePrev,
-        handleNext,
-        handleTouchStart,
-        handleTouchEnd,
-    } = useMobileNavigation(educationEntries.length);
-
-    /* Renders education cards & outer container */
-    return (
-        <Stack direction="column" spacing={2}>
-
-            {/* Section Header */}
-            <Stack>
-                <Typography variant="sectionTitle" align="left" sx={{ pt: 4 }}>
-                    {educations?.keys?.title}
-                </Typography>
-                <Typography variant="sectionLabel" align="left" sx={{ pt: 0 }}>
-                    {educations?.keys?.subtitle}
-                </Typography>
-            </Stack>
-
-            {/* Experiences */}
-            {isMobile ? (
-                total > 0 && (() => {
-                    const [key, education] = educationEntries[safeIndex];
-                    return (
-                        <Box key={key} onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}
-                             sx={{
-                                 width: "100%",
-                                 touchAction: "pan-y",
-
-                                 transition: slideDirection
-                                     ? "transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease"
-                                     : "none",
-
-                                 transform: slideDirection
-                                     ? `translate3d(${slideDirection === "left" ? "-50px" : "50px"}, 0, 0)`
-                                     : "translate3d(0, 0, 0)",
-
-                                 opacity: slideDirection ? 0 : 1,
-
-                                 willChange: slideDirection ? "transform, opacity" : "auto",
-                                 backfaceVisibility: "hidden",
-                             }}>
-                            <MobileCard
-                                title={education?.title}
-                                type={education?.type}
-                                date={education?.date}
-                                tags={{}}
-                                highlights={education?.highlights}
-                                parts={education?.parts}
-                                navigation={educations?.keys?.navigation}
-                                skillsTitle={educations?.keys?.skills}
-                                skills={education?.skills}
-                                isEducation={true}
-                            />
-                        </Box>
-                    );
-                })()
-            ) : (
-                <Stack direction="row" spacing={2} sx={{ alignItems: "stretch",
-                    overflowX: 'auto', pt: 2, '&::-webkit-scrollbar': { display: 'none', }, scrollbarWidth: 'none',
-                    msOverflowStyle: 'none'
-                }}>
-                    {educationEntries.map(([key, education]) => (
-                        <Box key={key} sx={{ breakInside: "avoid", mb: 1.5, width: { sm: 550, lg: 700 },
-                            minWidth: { sm: 550, lg: 700 }, flexShrink: 0 }}>
-                            <DesktopCard
-                                title={education?.title}
-                                type={education?.type}
-                                date={education?.date}
-                                tags={{}}
-                                highlights={education?.highlights}
-                                parts={education?.parts}
-                                navigation={educations?.keys?.navigation}
-                                skillsTitle={educations?.keys?.skills}
-                                skills={education?.skills}
-                                isEducation={true}
-                            />
-                        </Box>
-                    ))}
-                </Stack>
-            )}
-
-            {/* Mobile Navigation */}
-            {isMobile && total > 0 && (
-                <Stack direction="row" sx={{ width: "100%", alignItems: "center", justifyContent: "space-between" }}>
-                    <IconButton onClick={handlePrev} disabled={safeIndex === 0}
-                                sx={{
-                                    width: 40,
-                                    height: 40,
-                                    border: "1px solid",
-                                    borderColor: "divider",
-                                    borderRadius: "10px",
-                                    color: "text.primary",
-                                }}>
-                        <ChevronLeftIcon />
-                    </IconButton>
-
-                    <Typography variant="paperSection"
-                                sx={{
-                                    textAlign: "center",
-                                    fontWeight: 600,
-                                    fontVariantNumeric: "tabular-nums",
-                                }}>
-                        {String(safeIndex + 1).padStart(2, "0")}
-                        <Box component="span" sx={{ color: "text.secondary", mx: 0.5 }}>
-                            /
-                        </Box>
-                        {String(total).padStart(2, "0")}
-                    </Typography>
-
-                    <IconButton onClick={handleNext} disabled={safeIndex === total - 1} sx={{
-                        width: 40,
-                        height: 40,
-                        border: "1px solid",
-                        borderColor: "divider",
-                        borderRadius: "10px",
-                        color: "text.primary",
+    /* Builds the remark section */
+    function createRemark(institution, time, location, grades, prize) {
+        return (
+            <Stack direction="column" spacing={1} sx={{ px: 2, mt: -1 }}>
+                <Paper sx={{ p: 1 }}>
+                    <Typography variant="body1" sx={{
+                        fontSize: {
+                            xs: 14,
+                            sm: 15,
+                            md: 16,
+                        }, fontStyle: 'italic', whiteSpace: 'pre-line'
                     }}>
-                        <ChevronRightIcon />
-                    </IconButton>
-                </Stack>
-            )}
-        </Stack>
+                        <span style={{ fontStyle: 'normal' }}>🏫 </span>{` ${institution}\n`}
+                        <span style={{ fontStyle: 'normal' }}>⏳ </span>{` ${time}\n`}
+                        <span style={{ fontStyle: 'normal' }}>🌍 </span>{` ${location}`}
+                    </Typography>
+                </Paper>
+                <Paper sx={{ p: 1 }} >
+                    <Typography variant="body1" sx={{
+                        fontSize: {
+                            xs: 14,
+                            sm: 15,
+                            md: 16,
+                        }, fontStyle: 'italic', whiteSpace: 'pre-line'
+                    }}>
+                        <span style={{ fontStyle: 'normal' }}>🎓 </span>{` ${grades}\n`}
+                        {prize && <span style={{ fontStyle: 'normal' }}>🏆 </span>}{prize && `${prize}`}
+                    </Typography>
+                </Paper>
+            </Stack>
+        );
+    }
+
+    /* Creates object: [{key: key, label: label, colour: colour, modules: [string]}, ...]*/
+    function mapModules(modules) {
+        return Object.entries(modules)
+            .filter(([key, value]) => tagDefinitions[key])
+            .map(([key, moduleList]) => ({
+                key: key,
+                ...tagDefinitions[key],
+                modules: moduleList
+            }));
+    }
+
+    /* Builds the body section */
+    function createBody(modules) {
+        const mappedModules = mapModules(modules);
+        return (
+            <Stack direction="column" spacing={1} sx={{ p: 2 }}>
+                {mappedModules?.map((area) => (
+                    <Paper sx={{ p: 2 }}>
+                        <Stack direction="column">
+                            <Typography variant="subtitle1" sx={{ fontSize: '1rem', fontWeight: "bold", pb: 0.5 }}>
+                                {area?.label} Modules
+                            </Typography>
+                            <Box sx={{
+                                overflowX: "auto", width: "100%", scrollbarWidth: "none",
+                                "&::-webkit-scrollbar": { display: "none" }
+                            }}>
+                                <Stack direction="row" sx={{ alignItems: "flex-start", flexWrap: "wrap", gap: 1, minWidth: "fit-content" }}>
+                                    {area?.modules?.map((module, index) => (
+                                        <Tag key={index} label={module} colour={area.colour} textColour="text.default" sx={{
+                                            flexShrink: 0, width: "max-content",
+                                            "& .MuiChip-label": {
+                                                whiteSpace: "nowrap",
+                                                overflow: "visible",
+                                                textOverflow: "clip"
+                                            }
+                                        }} />
+                                    ))}
+                                </Stack>
+                            </Box>
+                        </Stack>
+                    </Paper>
+                ))}
+            </Stack>
+        );
+    }
+
+    /*************************** Expandable Functionality ******************************/
+
+    /* Stores expanded states of cards */
+    const [openEducation, setOpenEducations] = useState({});
+
+    /* Toggles expanded states of cards */
+    const toggle = (key) => {
+        setOpenEducations((prev) => ({
+            ...prev,
+            [key]: !prev[key],
+        }));
+    };
+
+    /* Creates grid with extendable cards, passes education details, expanded state and click listener */
+    return (
+        <Box sx={{ columnCount: { xs: 1, sm: 1, md: 2 }, columnGap: 1.5 }}>
+            {/* Returns [[key, item], ...] as [["education-1", {title: "", ...}], ...] */}
+            {Object.entries(education?.values).map(([key, education]) => (
+                <Box key={key} sx={{ breakInside: "avoid", mb: 1.5, }}>
+                    <ExtendableCard
+                        title={education?.title}
+                        remarks={createRemark(education?.institution, education?.time, education?.location, education?.grades, education?.prize)}
+                        header={
+                            <Paper sx={{ p: 2, m: 2 }}>
+                                <Typography variant="body1" sx={{ fontSize: '1rem', whiteSpace: 'pre-line' }}>
+                                    {`${education?.summary}\n\n${education?.thesis}`}
+                                </Typography>
+                            </Paper>
+                        }
+                        body={createBody(education?.modules)}
+                        expanded={!!openEducation[key]}
+                        onClick={() => toggle(key)} />
+                </Box>
+            ))}
+        </Box>
     );
 }

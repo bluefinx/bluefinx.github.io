@@ -1,1029 +1,1102 @@
 {
-  "header": {
-    "keys": {
-      "logo": {
-        "alt": "Blue shark fin with rose sun in background"
-      }
-    },
-    "values": {
-      "title": "Blue Finjan Butscher",
-      "subtitle": "Cybersecurity & IT Graduate"
-    }
-  },
-  "footer":{
-    "values": {
-      "licences": "Open Source Licences",
-      "signature": "2026 – Blue Finjan Butscher"
-    }
-  },
+  "header": "Blue Finjan Butscher",
+  "footer": "© 2026 - Blue Finjan Butscher",
+  "show-less": "Show less",
+  "show-more": "Show more",
+  "licenses": "Open Source Licenses",
+  "licensesLink": "/licenses.txt",
   "hero": {
     "keys": {
       "about": {
-        "title": "About Me",
-        "subtitles": ["Who I Am", "What Drives Me", "How I Work"]
+        "title": "About"
       },
       "logo": {
         "alt": "Blue shark fin with rose sun in background"
       },
       "contact": {
         "title": "Get in touch",
-        "email": "Copy email address",
-        "emailCopied": "Email address copied",
+        "email": "Copy Email",
+        "emailCopied": "Email copied",
         "linkedin": "LinkedIn",
         "github": "GitHub"
-      },
-      "languages": {
-        "title": "Languages"
-      },
-      "navigation": {
-        "title": "On this page"
-      },
-      "highlights": ["Projects", "Experiences"]
+      }
     },
     "values": {
-      "about": [
-        "I'm a recent graduate (Cybersecurity MSc, Applied Computer Science BSc). My experience covers mainly digital forensics, pentesting and secure software development (incl. part-time roles). I also have a strong IT foundation in system administration, hardening and networking (incl. certification), alongside an internship in data privacy and risk assessment.",
-        "I enjoy conducting digital investigations and assessments, gathering and structuring requirements and information and presenting findings. My interests range from high-level investigation projects to software development as well as integrating compliance into the process.",
-        "I'm comfortable analysing, structuring and presenting information at different levels of detail, from forensic and pentesting reports to technical documentation. This includes addressing diverse stakeholder requirements and communicating relevant findings. I also develop tools to support my work and improve efficiency, including an automated parser, shell scripts and a machine learning classifier."
-        ],
+      "about": {
+        "body": "Cybersecurity MSc graduate\nawarded the NCR Atleos Prize for Best Student of the Programme.\n\nFocused on Digital Forensics, Security Engineering and Secure Software Development.\n\nBridging offensive security and defensive engineering, from penetration testing to secure system architecture.\n\nSecurity and privacy are part of the process from the very beginning.",
+        "remark": "Currently available for freelance engagements and open to employment opportunities."
+      },
       "languages": [
         "German (native)",
-        "English (C2)",
-        "French (A2 - B1)",
-        "Russian (A1 - A2)",
-        "Dutch (A1)"
+        "English (fluent)",
+        "French (basic)",
+        "Russian (basic)"
       ],
-      "navigation": {
-        "home": {
-          "title": "Home",
-          "subtitle": "About Me"
-        },
-        "projects": {
-          "title": "Projects",
-          "subtitle": "Selected Work"
-        },
-        "experience": {
-          "title": "Experience",
-          "subtitle": "Professional Journey"
-        },
-        "education": {
-          "title": "Education",
-          "subtitle": "Academic Background"
-        },
-        "achievements": {
-          "title": "Achievements",
-          "subtitle": "Selected Milestones"
-        },
-        "references": {
-          "title": "References",
-          "subtitle": "Professional Testimonials"
+      "contact": {
+        "email1": "blue.butscher",
+        "email2": "protonmail.com",
+        "linkedin": "https://linkedin.com/in/blue-butscher",
+        "github": "https://github.com/bluefinx"
+      }
+    }
+  },
+  "focus-areas": {
+    "keys": {
+      "title": "Focus Areas",
+      "services": "Skills include, but are not limited to:"
+    },
+    "values": {
+      "DF": {
+        "title": "Digital Forensics & Incident Response",
+        "colour": "primary.main",
+        "services": {
+          "service-1": {
+            "label": "Artifact Analysis & Timeline Reconstruction",
+            "skills": [
+              "File System & Registry",
+              "User Activity",
+              "Browser, Cloud & Mobile",
+              "Event Correlation",
+              "Recovered Data"
+            ]
+          },
+          "service-2": {
+            "label": "Workflow Automation & Tooling",
+            "skills": [
+              "Evidence Processing",
+              "Data Transformation & Correlation",
+              "Investigation Workflow Optimisation",
+              "Reporting Support",
+              "Forensic Pipeline Development"
+            ]
+          },
+          "service-3": {
+            "label": "Investigation Reporting & Documentation",
+            "skills": [
+              "Investigation & Case",
+              "Timeline & Activity",
+              "Evidence Inventory",
+              "Technical Findings",
+              "Investigation Workflow"
+            ]
+          },
+          "service-4": {
+            "label": "Forensic Readiness & Case Management",
+            "skills": [
+              "Evidence Handling & Integrity",
+              "Chain of Custody Processes",
+              "Forensic Readiness Planning",
+              "Investigation Workflow Management",
+              "Tooling & Frameworks"
+            ]
+          },
+          "service-5": {
+            "label": "Data Processing & Case Preparation",
+            "skills": [
+              "Forensic Data Organisation",
+              "Investigation Data Preparation",
+              "Data Normalisation & Reduction",
+              "Artifact Classification & Categorisation",
+              "Evidence Inventory Management"
+            ]
+          }
+        }
+      },
+      "SE": {
+        "title": "Security Engineering",
+        "colour": "secondary.main",
+        "services": {
+          "service-1": {
+            "label": "Infrastructure & System Hardening",
+            "skills": [
+              "Linux Systems",
+              "Windows Systems",
+              "Firewall Setup",
+              "System Configuration",
+              "System Maintenance",
+              "Security Best Practices"
+            ]
+          },
+          "service-2": {
+            "label": "Identity & Access Security",
+            "skills": [
+              "User Management",
+              "Account Security",
+              "Authentication Setup",
+              "Credential Handling",
+              "Remote Access"
+            ]
+          },
+          "service-3": {
+            "label": "Security Reviews & Threat Analysis",
+            "skills": [
+              "Configuration Review",
+              "Insecure Workflows",
+              "Trust Boundaries",
+              "Access Risks",
+              "Operational Risks"
+            ]
+          },
+          "service-4": {
+            "label": "Secure System Design",
+            "skills": [
+              "System Workflows",
+              "Role Structures",
+              "Audit Trails",
+              "Service Separation",
+              "Integrity Controls"
+            ]
+          }
+        }
+      },
+      "SD": {
+        "title": "Software Development",
+        "colour": "tertiary.main",
+        "services": {
+          "service-1": {
+            "label": "Full-Stack Application Development",
+            "skills": [
+              "Web Applications",
+              "Desktop Applications",
+              "Mobile Applications",
+              "Frontend & Backend Development",
+              "REST APIs",
+              "Database Integration"
+            ]
+          },
+          "service-2": {
+            "label": "Programming & Automation",
+            "skills": [
+              "Python",
+              "Java",
+              "C#",
+              "Bash",
+              "PowerShell",
+              "CLI Tools",
+              "Automation Scripts"
+            ]
+          },
+          "service-3": {
+            "label": "Backend & System Architecture",
+            "skills": [
+              "API Design",
+              "Microservices",
+              "Database Design",
+              "System Architecture",
+              "Legacy Refactoring",
+              "Docker",
+              "FastAPI",
+              ".NET"
+            ]
+          },
+          "service-4": {
+            "label": "Secure Software Development",
+            "skills": [
+              "Secure Coding",
+              "Security-by-Design",
+              "Authentication & Authorisation",
+              "Role-Based Access Control",
+              "Audit Logging",
+              "Data Integrity",
+              "Security Best Practices"
+            ]
+          },
+          "service-5": {
+            "label": "Technical Documentation & Software Planning",
+            "skills": [
+              "Technical Documentation",
+              "Requirements Analysis",
+              "Workflow Design",
+              "Software Planning",
+              "User Requirements",
+              "UI/UX Considerations",
+              "Testing & Usability"
+            ]
+          }
+        }
+      },
+      "PT": {
+        "title": "Pentesting",
+        "colour": "quaternary.main",
+        "services": {
+          "service-1": {
+            "label": "Vulnerability Assessment & Findings Validation",
+            "skills": [
+              "Vulnerability Scanning",
+              "Findings Validation",
+              "Risk Assessment",
+              "Security Misconfiguration"
+            ]
+          },
+          "service-2": {
+            "label": "Web Application Security",
+            "skills": [
+              "Business Logic",
+              "Authentication Testing",
+              "Session Management",
+              "Input Validation",
+              "Workflow Security",
+              "Threat Modelling"
+            ]
+          },
+          "service-3": {
+            "label": "Active Directory Security",
+            "skills": [
+              "Active Directory Enumeration",
+              "Privilege Escalation",
+              "Credential Exposure",
+              "Authentication Review",
+              "Service Misconfiguration"
+            ]
+          },
+          "service-4": {
+            "label": "Attack Surface Mapping",
+            "skills": [
+              "Port Scanning",
+              "Service Enumeration",
+              "External Exposure",
+              "Asset Mapping",
+              "Infrastructure Documentation"
+            ]
+          },
+          "service-5": {
+            "label": "Structured Reporting & Remediation",
+            "skills": [
+              "Technical Reporting",
+              "Risk Prioritisation",
+              "Remediation Planning",
+              "Security Documentation",
+              "Finding Reproduction"
+            ]
+          }
+        }
+      },
+      "IT": {
+        "title": "General IT",
+        "colour": "quinary.main",
+        "services": {
+          "service-1": {
+            "label": "Server Administration",
+            "skills": [
+              "Server Setup",
+              "System Maintenance",
+              "SSH Access",
+              "Firewall Hardening",
+              "CLI Administration"
+            ]
+          },
+          "service-2": {
+            "label": "Self-Hosted Service Deployment",
+            "skills": [
+              "Nextcloud",
+              "SMB File Sharing",
+              "RaspberryPi",
+              "VPN Setup",
+              "Service Configuration"
+            ]
+          },
+          "service-3": {
+            "label": "Network Configuration & Troubleshooting",
+            "skills": [
+              "IP Configuration",
+              "Subnetting",
+              "Routing & Switching",
+              "VLANs",
+              "Cisco CLI"
+            ]
+          },
+          "service-4": {
+            "label": "System Troubleshooting & Diagnostics",
+            "skills": [
+              "Log Analysis",
+              "Connectivity Diagnostics",
+              "Service Debugging",
+              "Process Inspection",
+              "Network Troubleshooting"
+            ]
+          },
+          "service-5": {
+            "label": "Technical Documentation",
+            "skills": [
+              "Setup Documentation",
+              "Infrastructure Documentation",
+              "Configuration Guides",
+              "Reproducibility",
+              "Maintenance Procedures"
+            ]
+          }
+        }
+      },
+      "DP": {
+        "title": "Data Privacy & Compliance",
+        "colour": "senary.main",
+        "services": {
+          "service-1": {
+            "label": "GDPR Documentation & Data Mapping",
+            "skills": [
+              "RoPA",
+              "Data Flow Mapping",
+              "PII Workflow Analysis",
+              "Processing Activity Documentation",
+              "Privacy Gap Identification"
+            ]
+          },
+          "service-2": {
+            "label": "Security Governance & Risk Assessment",
+            "skills": [
+              "Asset Inventory",
+              "Risk Assessment Support",
+              "Risk Register",
+              "Threat Identification"
+            ]
+          },
+          "service-3": {
+            "label": "Security & Privacy Policy Drafting",
+            "skills": [
+              "Access Control Policies",
+              "Password Policies",
+              "Remote Work Guidelines",
+              "Data Handling Procedures"
+            ]
+          },
+          "service-4": {
+            "label": "Contingency Planning Support",
+            "skills": [
+              "Data Breach Planning",
+              "Escalation Procedures",
+              "Recovery Prioritisation",
+              "Backup & Recovery Documentation"
+            ]
+          },
+          "service-5": {
+            "label": "Awareness & Compliance Training Material",
+            "skills": [
+              "Security Awareness",
+              "GDPR Awareness",
+              "Phishing & Password Security Guidance",
+              "Internal Security Checklists"
+            ]
+          }
         }
       }
     }
   },
-  "areas": {
-    "ALL": {
-      "label": "All"
+  "tabs": {
+    "keys": {
+      "title": "Professional Profile"
     },
+    "values": [
+      "Projects",
+      "Experience",
+      "Skills",
+      "Education",
+      "Certificates"
+    ]
+  },
+  "tags": {
     "DF": {
-      "label": "Digital Forensics"
+      "label": "Digital Forensics",
+      "colour": "primary.main"
     },
-    "CP": {
-      "label": "Data Privacy & Compliance"
+    "IR": {
+      "label": "Incident Response",
+      "colour": "primary.main"
     },
-    "PT": {
-      "label": "Pentesting"
+    "SE": {
+      "label": "Security Engineering",
+      "colour": "secondary.main"
     },
     "SD": {
-      "label": "Software Engineering & Development"
+      "label": "Software Development",
+      "colour": "tertiary.main"
     },
-    "VM": {
-      "label": "Vulnerability Management"
+    "PT": {
+      "label": "Pentesting",
+      "colour": "quaternary.main"
     },
-    "SA": {
-      "label": "System Administration"
+    "IT": {
+      "label": "General IT",
+      "colour": "quinary.main"
     },
-    "CG": {
-      "label": "Cryptography"
+    "DP": {
+      "label": "Data Privacy",
+      "colour": "senary.main"
     },
-    "GI": {
-      "label": "General IT & AI"
-    },
-    "CR": {
-      "label": "Current / Active"
+    "CP": {
+      "label": "Compliance",
+      "colour": "senary.main"
     }
   },
   "projects": {
     "keys": {
-      "title": "Projects",
-      "subtitle": "Selected Work & Case Studies",
-      "navigation": [
-        "Overview",
-        "Problem & Scope",
-        "What I did",
-        "Results & Learnings"
-      ],
-      "sublabel": "Key Takeaways",
-      "skills": "Skills & Tools",
-      "filter": "Filter by"
+      "general-title": "What I did",
+      "specific-labels": {
+        "DF": "Digital Forensics Learnings",
+        "IR": "Incident Response Learnings",
+        "DR": "DFIR Learnings",
+        "SE": "Security Engineering Learnings",
+        "SD": "Software Development Learnings",
+        "PT": "Pentesting Learnings",
+        "IT": "IT Learnings",
+        "DP": "Data Privacy Learnings"
+      }
     },
     "values": {
       "project-1": {
-        "title": "Forensic Case Management Framework & Tool Architecture",
-        "type": "Master Thesis & Paper (Under Review)",
-        "date": "2025 - 2026",
-        "highlights": [
+        "title": "Mobile & Computer Forensics Case Studies (Academic Lab)",
+        "summary": "Conducted two structured digital forensic investigations involving 56 mobile and cloud extraction files across multiple devices and online accounts, as well as a 5 GB disk image. Performed evidence triage, artifact analysis, event reconstruction and cross-source correlation to produce expert witness-style forensic reports containing evidence inventories, timeline visualisations and evidence-supported investigative findings.",
+        "general": [
+          "Conducted forensic examinations across 56 extraction files derived from mobile devices, SIM cards, tablets and cloud-based accounts, including social media, email and cloud storage data.",
+          "Performed artifact analysis across messaging applications, documents, images, browser activity, device configurations, system artifacts and user-generated content.",
+          "Analysed a 5 GB disk image through operating system auditing, deleted partition recovery, keyword searching, malware scanning and registry examination.",
+          "Correlated evidence from mobile, cloud and endpoint sources to reconstruct user activities, establish event sequences and resolve timestamp discrepancies across multiple time zones.",
+          "Produced expert witness-style forensic reports including evidence inventories, examination methodology, visualised timelines, event reconstruction and evidence-supported hypotheses."
+        ],
+        "specific": [
           [
-            "8 Module",
-            "Framework"
+            "Analysed evidence from 17 physical devices and 12 cloud/social media accounts (overall 56+ forensic extraction files), consolidating findings into a unified investigative assessment.",
+            "Reconstructed user activity and event timelines through correlation of messaging, browser, cloud, registry and file system artifacts across multiple evidence sources.",
+            "Delivered two comprehensive forensic reports containing evidence inventories, timeline visualisations, examination procedures and evidence-supported conclusions suitable for formal investigative review."
           ],
           [
-            "16",
-            "Microservices"
-          ],
-          [
-            "Full-Stack",
-            "Partial Prototype"
+            "Identified and prioritised high-value forensic artifacts from diverse evidence sources, enabling efficient investigation and response decision-making.",
+            "Supported incident scoping and post-incident analysis through event reconstruction, deleted data recovery, malware assessment and user activity analysis.",
+            "Provided actionable findings and evidence-based hypotheses that inform containment, remediation planning and follow-up investigative activities."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Developed a digital forensics requirements framework and open-source case and evidence management tool architecture, addressing a market dominated by proprietary tools. Combined a comprehensive literature review and comparative tool analysis to design a secure-by-design microservice reference architecture that ensures chain-of-custody integrity and separates forensically sensitive evidence from operational data. Implemented a partial proof-of-concept prototype for limited usability testing.",
-            "takeaways": [
-              "Conducted requirements analysis of open-source digital forensics case management.",
-              "Designed a theoretical requirements framework and practical forensic tool architecture."
-            ]
-          },
-          {
-            "content": "Identified a gap in open-source tooling for DF case and evidence management. The few existing tools are mostly proprietary and limited in accessibility and the topic is under-researched despite growing challenges for practitioners. Conducted a comprehensive literature review, derived a requirements framework and compared six existing tools against the framework. Subsequently, designed a modular microservice-based reference architecture and implemented a partial proof-of-concept prototype to enable limited usability testing.",
-            "takeaways": [
-              "Addressed a gap in accessible open-source forensic case management tools.",
-              "Performed a lit review, gap analysis, requirements analysis and tool engineering."
-            ]
-          },
-          {
-            "content": "Analysed 22 academic sources and derived theoretical functional, operational and usability requirements, resulting in a DF case management reference framework with 8 modules. Compared 6 existing tools against the framework in a gap analysis and identified their gaps. Designed an open source, secure-by-design reference architecture that addresses these gaps and implements the framework in practice, with 16 microservices and 20 forensic and security properties covering chain of custody, trust boundaries, data isolation and audit logging. Built a partial proof-of-concept prototype with FastAPI, React, PostgreSQL (five database models), JavaScript, Python, REST APIs and WebSockets, fully containerised with Docker Compose, to evaluate technical feasibility and run limited usability testing. Documented the framework, architecture and evaluation in a journal paper (under review).",
-            "takeaways": [
-              "Derived an 8-module requirements framework, followed by a gap analysis of 6 tools.",
-              "Designed an architecture with 16 microservices and 20 forensic & security properties."
-            ]
-          },
-          {
-            "content": "Delivered a DF case management requirements framework designed as a component checklist and gap identifier for tools. Designed a secure-by-design open source reference architecture as a blueprint for open-source tool implementations, featuring comprehensive forensic and security properties necessary for forensic soundness. Implemented a working prototype using a modern stack to validate its technical feasibility and usability. Gained hands-on experience in turning research-derived requirements into a microservice architecture and a full-stack implementation. Gained an understanding of forensic investigation workflows and forensic integrity techniques, including chain of custody, data isolation and audit logging. Contributed the work to the research community through a journal paper currently under review.",
-            "takeaways": [
-              "Delivered a comparable requirements framework and open-source blueprint.",
-              "Learned about evidence handling, forensic soundness and investigation workflows."
-            ]
-          }
-        ],
-        "skills": ["Digital Forensics", "Case Management", "Forensic Soundness", "Evidence Integrity", "Chain of Custody", "Security Architecture", "Secure-by-Design", "Microservices", "Python", "FastAPI", "React", "JavaScript", "PostgreSQL", "SQL", "Docker", "REST APIs", "WebSockets", "Requirements Engineering", "Gap Analysis", "Audit Logging"]
+        ]
       },
       "project-2": {
-        "title": "Automated Forensic Parser Tool",
-        "type": "Open-Source Tool (Beta Version)",
-        "date": "2025",
-        "link": "GitHub Repository",
-        "highlights": [
+        "title": "Digital Forensics Case Management Framework & Tool Prototype (Master Thesis)",
+        "summary": "Researched digital forensics case management through an analysis of 20 academic papers and 5 additional industry sources, deriving an 8-module requirements framework for forensic case management systems. Based on a comparative assessment of 6 existing solutions, designed and prototyped a security-by-design digital forensics case management platform addressing 20 forensic and security properties, with a focus on evidence integrity, chain of custody, auditability and investigator workflows.",
+        "remark": "Currently being written up as a paper.",
+        "general": [
+          "Conducted a structured literature review of 20 academic publications and 5 industry sources to identify digital forensics case management requirements and best practices.",
+          "Developed an 8-module requirements framework covering forensic workflows, evidence management, chain of custody, security & risk controls and case lifecycle tracking.",
+          "Evaluated 6 forensic case management solutions against the framework and performed a gap analysis to identify usability, security and capability deficiencies.",
+          "Designed a microservices-based architecture consisting of 16 services with defined trust boundaries, RBAC, audit logging, integrity validation and security-by-design principles.",
+          "Developed a proof-of-concept implementation using FastAPI, React, PostgreSQL, Redis, Docker Compose and Keycloak to validate architecture and usability."
+        ],
+        "specific": [
           [
-            "7-Stage",
-            "Pipeline"
+            "Established an 8-module forensic case management framework derived from 25 research and industry sources, translating forensic best practices into actionable system requirements.",
+            "Identified capability, workflow and security gaps across 6 existing forensic case management solutions and incorporated findings into the target architecture.",
+            "Designed a system addressing 20 forensic and security properties, including evidence integrity, chain of custody, auditability, access control and investigation traceability."
           ],
           [
-            "30+",
-            "Metadata Fields"
-          ],
-          [
-            "Python",
-            "Cross-Platform"
+            "Designed a 16-microservice architecture and implemented a proof-of-concept consisting of 5 partially implemented services, including an API Gateway, Keycloak integration and supporting backend services with Redis integration.",
+            "Developed a React/MUI frontend comprising 12 pages and 25 reusable components, supported by 2 REST APIs and WebSocket integration.",
+            "Implemented a PostgreSQL data layer with 5 database models, SQLAlchemy ORM mappings and Pydantic schemas, fully containerised using Docker Compose."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Developed a cross-platform Python tool that partially automates the analysis of files recovered with foremost, a file carving tool. Implemented automated duplicate detection and performance improving strategies, reducing manual review effort and time. Packaged the solution in a reproducible Docker setup and added Bash and PowerShell startup scripts to ensure consistent runs across platforms.",
-            "takeaways": [
-              "Developed a cross-platform Python tool to partially automate recovered file analysis.",
-              "Improved performance and added startup scripts for a more convenient execution."
-            ]
-          },
-          {
-            "content": "Faced a time-consuming and error-prone workflow when manually examining and sorting the large number of files extracted by foremost. Identified the need for a tool that reduces manual triage effort. Designed a CLI tool that bridges the gap between file carving and file analysis. The tool reads foremost scan information, runs ExifTool on all extracted files, detects duplicates and generates a comprehensive JSON report with statistics on the full dataset and each individual file. ",
-            "takeaways": [
-              "Reduced manual triage effort sorting through files extracted by foremost.",
-              "Designed CLI tool to bridge gap between file carving and file analysis."
-            ]
-          },
-          {
-            "content": "Built a cross-platform Python tool with Docker and PostgreSQL, structured as a 7-stage automated pipeline with 3 database models. Parsed the foremost audit file and stored its data in the database. Grouped extracted files by extension and processed them in batches to improve performance. Extracted metadata with ExifTool, using a Python-based fallback and normalised over 30 metadata fields into structured records. Computed SHA-256 hashes for every file, identified duplicates and organised them into duplicate groups for faster detection. Exported image files for future web views and generated a JSON report from all database records. Added Bash and PowerShell startup scripts, input validation and error handling. Tested the tool with a dataset of 10,000 extracted files.",
-            "takeaways": [
-              "Designed a 7-stage automated pipeline, parsing the audit file and individual files.",
-              "Normalised over 30 metadata fields and included JSON reports with stats on files."
-            ]
-          },
-          {
-            "content": "Delivered a working forensic automation tool that significantly reduces manual triage effort. Applied the full software development lifecycle, including requirements analysis, solution design, implementation, testing and deployment. Gained hands-on experience in building containerised, cross-platform tools and designing efficient batch-processing pipelines for large datasets.",
-            "takeaways": [
-              "Applied full software development cycle including requirements analysis and testing.",
-              "Gained experience with automated pipeline processing for large datasets."
-            ]
-          }
-        ],
-        "skills": ["Python", "Docker", "Shell Scripting", "Data Transformation", "Process Automation", "Performance Optimisation", "Foremost", "ExifTool", "Data Modeling", "Docker", "Input Validation", "Error Handling"]
+        ]
       },
       "project-3": {
-        "title": "Manual Open-Source Web App Security Assessment",
-        "type": "Academic Project",
-        "date": "2020 - 2021",
-        "highlights": [
+        "title": "Forensic Artifact Processing Automation Tool (Open Source)",
+        "summary": "Designed and developed a cross-platform forensic artifact processing and reporting tool in Python that partially automates the analysis of recovered files. The Docker-based solution parses Foremost file carving outputs, extracts and normalises metadata using ExifTool, detects duplicate files, stores results in PostgreSQL and generates structured JSON reports, reducing manual triage effort and improving investigation efficiency.",
+        "remark": "Open-source beta release available on GitHub.",
+        "link": "https://github.com/bluefinx/foremost-parser",
+        "linkText": "GitHub",
+        "general": [
+          "Designed and developed a platform-independent Python CLI application for automated forensic artifact processing and reporting.",
+          "Implemented parsing functionality for Foremost file-carving outputs to transform recovered files into structured data.",
+          "Integrated ExifTool to extract and normalise 30+ metadata fields from disk images and individual recovered files.",
+          "Developed duplicate detection logic to identify redundant artifacts and improve evidence review efficiency.",
+          "Built a Docker-based solution with PostgreSQL storage, JSON report generation, input validation, error handling and cross-platform startup scripts using Bash and PowerShell."
+          ],
+        "specific": [
           [
-            "6-month",
-            "Pentest"
+            "Applied forensic file processing workflows including file carving analysis, metadata extraction and automated triage using a test dataset of nearly 10,000 files.",
+            "Developed practical understanding of how metadata normalisation and duplicate detection support evidence correlation, filtering and efficient forensic investigation workflows.",
+            "Built an automated DFIR processing pipeline that transforms raw forensic outputs into structured investigation data and reports, reducing repetitive manual analysis steps."
           ],
           [
-            "13",
-            "Vulnerabilities"
-          ],
-          [
-            "18",
-            "Attack Categories"
+            "Applied the software development lifecycle by performing requirements analysis, solution design, implementation, testing and deployment for a forensic automation tool.",
+            "Designed and implemented a 7-stage processing pipeline covering ingestion, parsing, metadata extraction, duplicate detection, database storage, report generation and cleanup.",
+            "Developed a maintainable cross-platform application architecture using Python, Docker and PostgreSQL with 3 database models and automated execution through Bash and PowerShell startup scripts."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Conducted a 6-month manual vulnerability assessment of a zero-knowledge, open-source, privacy-focused web application as part of university studies. Tested the application during active development with new releases every two weeks. Covered server side, network and client side without automated scanning tools, using Burp Suite for manual request analysis. Documented findings in a final report with remediation recommendations and responsibly disclosed them to the developers.",
-            "takeaways": [
-              "Conducted a 6-month manual vulnerability assessment of a web application.",
-              "Covered server, network and client side and documented findings in a final report."
-            ]
-          },
-          {
-            "content": "Assessed the security of a privacy-focused web application with no automated scanning tools. Installed the application on a local VM and tested all functionalities, pages, network traffic and parameters. Reviewed the main code files and used Burp Suite exclusively for manual request interception. Excluded the encryption module, which was removed from the test instance, and limited server-side testing to the local instance. Adapted the testing to a 6-month period with biweekly releases.",
-            "takeaways": [
-              "Assessed security of a zero-knowledge web application without automated scanning.",
-              "Installed the app on a local VM and tested all functionalities, pages and network traffic."
-            ]
-          },
-          {
-            "content": "Developed an own testing methodology while working through a web application hacking book. Mapped all functionalities and pages and divided the application into server side, network and client side. Tested every input field and HTTP request manipulation option against the OWASP Top 10. Combined manual code review, browser-based testing and HTTP traffic analysis in Burp Suite to find and validate vulnerabilities in authentication, session management, business logic, access control, client-side trust, XSS, CSRF, file handling and social engineering scenarios. Built proof-of-concept exploits, assigned risk ratings and disclosed findings responsibly. Wrote a final report with remediation recommendations based on root cause analysis and secure design principles.",
-            "takeaways": [
-              "Developed own testing methodology and tested all input and manipulation options.",
-              "Tested against OWASP Top 10 and validated with proof-of-concept exploits."
-            ]
-          },
-          {
-            "content": "Identified and validated 13 vulnerabilities across 18 attack categories (6 high, 5 medium and 2 low severity). Delivered proof-of-concept exploits, risk ratings and remediation recommendations. Strengthened manual assessment skills and developed a structured, self-designed testing methodology. Learned that zero-knowledge architectures reduce entry points but do not guarantee security. Gained particular insight into social engineering opportunities in web applications that store very little personal user information.",
-            "takeaways": [
-              "Validated 13 vulnerabilities including risk ratings and remediation recommendations.",
-              "Gained insights into manual assessments and zero-knowledge social engineering."
-            ]
-          }
-        ],
-        "skills": ["Manual assessment", "zero-knowledge", "burp suite", "web application security", "remediation recommendations", "risk rating", "OWASP Top 10", "manual code review", "social engineering", "HTTP manipulation", "XSS", "CSRF", "client-side trust", "responsible disclosure"]
+        ]
       },
       "project-4": {
-        "title": "Digital Forensic Investigations: Mobile & Computer",
-        "type": "Academic Projects",
-        "date": "2020 & 2025",
-        "highlights": [
+        "title": "Manual Open-Source Web Application Security Assessment (Real-World)",
+        "summary": "Conducted a 6-month manual security assessment of a zero-knowledge open-source web application as part of a university project. Set up a local VM environment, performed manual code review, browser-based testing and HTTP traffic analysis and identified 13+ validated security findings across 18 attack categories, including multiple high-severity vulnerabilities affecting authentication, session management, business logic and client trust.",
+        "general": [
+          "Configured a local VM environment to deploy and assess a zero-knowledge open-source web application.",
+          "Performed manual code review and browser-based security testing to analyse application behaviour and identify vulnerabilities.",
+          "Used Burp Suite to intercept, manipulate and replay HTTP requests for vulnerability discovery and exploit validation.",
+          "Assessed 18 attack categories, including authentication, session management, XSS, CSRF, file handling, business logic flaws, access control and social engineering scenarios using manual penetration testing techniques.",
+          "Documented 13+ validated findings, assigned risk ratings and developed proof-of-concept exploits with remediation recommendations."
+        ],
+        "specific": [
           [
-            "56",
-            "Extraction Files"
+            "Identified 13+ validated vulnerabilities, including 6 high-severity, 5 medium-severity and 2 low-severity findings through entirely manual testing.",
+            "Discovered vulnerabilities affecting stored XSS, session management, file upload, business logic, access control, data integrity and client-side trust mechanisms.",
+            "Validated exploitability through manual proof-of-concept testing using Burp Suite, browser developer tools and HTTP request manipulation."
           ],
           [
-            "Complete",
-            "Forensic Investigations"
-          ],
-          [
-            "Reporting",
-            "Expert Witness"
+            "Analysed root causes across 18 security domains, including authentication, authorisation, input validation, session management and client-server trust boundaries.",
+            "Produced remediation recommendations for secure input validation, session handling, authorisation checks and client-side trust assumptions.",
+            "Applied secure design principles to classify vulnerabilities, assess risk and map findings to practical mitigation strategies."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Conducted two end-to-end digital forensic investigations as part of university studies, one in mobile forensics and one in computer forensics. Worked once as part of an analyst team and once as a single examiner. Examined pre-acquired forensic images and verified them against provided hash values. Covered the full workflow from evidence triage to expert reporting, documenting each case in an expert witness report, one in Australian and one in UK court style.",
-            "takeaways": [
-              "Conducted two full digital forensic investigations (mobile & computer).",
-              "Covered the full investigation workflow, concluding with 2 expert witness reports."
-            ]
-          },
-          {
-            "content": "Investigated two cases with different structures. In the mobile case, focused on one legal question or hypothesis within an analyst team and triaged the evidence to select the relevant data from 56 extractions across 17 devices and 12 cloud and social media accounts. In the computer case, examined a 5 GB disk image in full as the sole examiner. Worked exclusively with finished images and provided hash values, so acquisition and device handling were out of scope. Reported the findings of each case in a court-style expert witness report.",
-            "takeaways": [
-              "Worked within analyst team, triaging evidence from 56 extractions across 17 devices.",
-              "Worked as a single examiner, comprehensively examining a 5 GB disk image."
-            ]
-          },
-          {
-            "content": "Triaged and examined 56 extraction files from mobile devices, SIM cards, tablets and cloud accounts, including social media, email and cloud storage data. Analysed the 5 GB disk image through operating system auditing, deleted partition recovery, keyword searching, malware scanning and registry examination. Performed artifact analysis across messaging applications, documents, images, browser and email activity, device configurations and system artifacts. Correlated evidence from mobile, cloud and endpoint sources to reconstruct user activity, establish event sequences and resolve timestamp inconsistencies across multiple time zones. Authored two expert witness reports with evidence inventories, event timelines and visualisations, hypotheses and evidence-based conclusions.",
-            "takeaways": [
-              "Correlated evidence from a broad range of sources to reconstruct user activity.",
-              "Provided evidence inventories, timelines and evidence-based conclusions."
-            ]
-          },
-          {
-            "content": "Identified and prioritised high-value forensic artifacts from diverse evidence sources, enabling efficient investigation and decision-making. Delivered two expert witness reports that followed Australian and UK court style guidelines. Gained hands-on experience in triaging large evidence sets, correlating artifacts across devices and cloud sources and presenting forensic findings in a structured, defensible way.",
-            "takeaways": [
-              "Conducted efficient investigations through prioritising artifacts from diverse sources.",
-              "Gained experience in end-to-end forensic investigations with larger datasets."
-            ]
-          }
-        ],
-        "skills": ["Expert witness reporting", "image verification", "evidence triage", "legal hypotheses", "cross-source correlation", "keyword search", "partition recovery", "registry examination", "event timelines", "user activity artifacts", "event reconstruction", "evidence inventory", "evidence integrity"]
+        ]
       },
       "project-5": {
-        "title": "Cryptanalysis of DiCal-IDEA Implementation",
-        "type": "Bachelor Thesis",
-        "date": "2023",
-        "highlights": [
+        "title": "Windows Domain Security Assessment (Academic Lab)",
+        "summary": "Performed a hands-on penetration test against a Windows Active Directory lab environment simulating common enterprise weaknesses. Identified and exploited misconfigurations leading to credential compromise, privilege escalation and system-level access.",
+        "general": [
+          "Performed network and service enumeration with Nmap across SMB, DNS, SMTP, FTP, RDP and SSH",
+          "Used Nessus and manual validation to identify vulnerabilities and exposed services",
+          "Analysed Active Directory users, authentication mechanisms, password policies and service configurations",
+          "Exploited misconfigurations for credential harvesting, password cracking, privilege escalation and admin account compromise",
+          "Gained system-level access on a target server and documented attack paths and remediation recommendations"
+        ],
+        "specific": [
           [
-            "236",
-            "Ciphertext Samples"
+            "Improved practical Active Directory pentesting skills from enumeration to full system compromise",
+            "Gained hands-on experience with Nmap, Nessus, credential attacks and privilege escalation techniques",
+            "Learned how multiple small weaknesses can be chained into realistic enterprise attack paths"
           ],
           [
-            "4",
-            "Hypotheses"
-          ],
-          [
-            "Cryptanalysis",
-            "Exclusion-Based"
+            "Developed a stronger understanding of common Windows AD misconfigurations and hardening practices",
+            "Learned how weak authentication, permissions and exposed services increase enterprise attack surface",
+            "Improved technical reporting, root cause analysis and remediation recommendation skills"
           ]
-        ],
-        "parts": [
-          {
-            "content": "Conducted a structured cryptographic security assessment of Swissphone's proprietary DiCal-IDEA encryption, used in POCSAG paging systems for German emergency services (BOS). Analysed the non-public algorithm using ciphertext samples and publicly available information, working in a ciphertext-only scenario. Tested hypotheses on the cipher's structure and behaviour through exclusion-based cryptanalysis and presented the most probable implementation as the final result.",
-            "takeaways": [
-              "Conducted a structured cryptographic security assessment of proprietary encryption.",
-              "Worked in cipher text-only scenario, testing different hypotheses through exclusion."
-            ]
-          },
-          {
-            "content": "Analysed Swissphone's proprietary DiCal-IDEA implementation with the goal of uncovering as much as possible about its undisclosed algorithm. Worked in a ciphertext-only scenario with timestamps for each message. Collected all available information, analysed the ciphertexts, formulated hypotheses and tested them as far as possible. Presented the most likely solution based on the evidence.",
-            "takeaways": [
-              "Aimed to uncover as much as possible about the undisclosed algorithm.",
-              "Collected information, analysed ciphertexts and presented most likely hypothesis."
-            ]
-          },
-          {
-            "content": "Researched public cryptographic literature, protocol specifications and existing analyses of IDEA and DiCal-IDEA. Analysed 236 ciphertext samples with timestamp metadata, using ciphertext-only analysis and protocol correlation to identify message structures, recurring protocol characteristics and transmission patterns. Developed and tested 4 independent hypotheses through exclusion-based cryptanalysis, covering message structure, cipher mode of operation, IV generation, timestamp integration and replay protection. Narrowed down plausible implementation scenarios by systematic elimination despite limited implementation knowledge. Performed threat modelling of the encryption implementation, IV handling and replay protection to assess potential weaknesses and attack vectors.",
-            "takeaways": [
-              "Correlated available information with 236 provided ciphertext samples and timestamps.",
-              "Tested 4 independent hypotheses and performed threat modelling for attack vectors."
-            ]
-          },
-          {
-            "content": "Identified multiple plausible attack vectors against the proprietary implementation through protocol analysis and threat modelling. Assessed exploitation feasibility under strict ciphertext-only conditions without access to source code, usable plaintext or implementation details. Derived evidence-based findings from encrypted data using reproducible analytical methods. Gained experience in hypothesis-driven cryptanalysis and in evaluating proprietary cryptography under limited information.",
-            "takeaways": [
-              "Identified the most plausible implementation and multiple potential attack vectors.",
-              "Derived evidence-based findings from limited information using reproducible methods."
-            ]
-          }
-        ],
-        "skills": ["Ciphertext-only analysis", "threat modelling", "information gathering", "cryptanalysis", "protocol analysis", "vulnerability assessment", "technical research", "pattern recognition", "symmetric encryption", "block ciphers"]
+        ]
       },
       "project-6": {
-        "title": "Windows Active Directory Pentest",
-        "type": "Academic Project",
-        "date": "2025",
-        "highlights": [
-          [
-            "Attack Paths",
-            "Active Directory"
-          ],
-          [
-            "Security",
-            "Windows Servers"
-          ],
-          [
-            "Methodology",
-            "End-to-end"
-          ]
+        "title": "OWASP-based Web Application Pentest (Academic Lab)",
+        "summary": "Performed a methodology-driven web application penetration test based on the OWASP Testing Guide, combining automated scanning with manual validation and exploitation. Identified and demonstrated vulnerabilities including SQL injection, XSS, broken authentication, session hijacking and business logic flaws in a realistic attack scenario.",
+        "general": [
+          "Conducted reconnaissance and attack surface mapping against the target web application",
+          "Tested authentication, authorisation, session management, input validation and business logic",
+          "Used OWASP ZAP, Wapiti, and Nessus to identify vulnerabilities and manually validate findings",
+          "Exploited SQL injection for database access using manual techniques and sqlmap, leveraged XSS with BeEF hook for client-side control, used Weevely for post-exploitation activities and demonstrated admin session replay attacks",
+          "Documented confirmed findings, exploitation evidence, attack paths and mitigation recommendations in a structured report"
         ],
-        "parts": [
-          {
-            "content": "Conducted an end-to-end penetration test of a two-server Windows Active Directory lab environment as part of university studies, following a structured custom methodology. Chained multiple exploits to achieve full domain compromise and system-level access. Documented attack paths, risk-rated findings and remediation recommendations in a final report.",
-            "takeaways": [
-              "Conducted end-to-end Windows Active Directory pentest with full domain compromise.",
-              "Followed custom methodology and documented findings and remediation in report."
-            ]
-          },
-          {
-            "content": "Tested a lab network of two Windows domain servers hosting one Active Directory domain, using a Windows client and a Kali Linux instance as testing platforms. Followed a custom methodology provided for the project and based on established penetration testing frameworks, covering reconnaissance, enumeration, vulnerability validation, exploitation and post-exploitation. Assessed both servers for vulnerabilities and possible exploits, evaluated the overall security state of the network and discussed potential countermeasures in a final report.",
-            "takeaways": [
-              "Tested a 2-server Active Directory domain using a Windows and Kali client.",
-              "Discussed servers' and network's overall security state and countermeasures."
-            ]
-          },
-          {
-            "content": "Performed TCP/UDP network and service enumeration, enumerating 20+ exposed network services (including SMB, DNS, SMTP, FTP, RDP and SSH), one Active Directory domain and 50 user accounts using Nmap, Nessus and manual tools such as ADExplorer, DNSRecon, Gobuster and FFUF. Analysed authentication mechanisms, password policies and service configurations to identify vulnerability root causes. Exploited AD misconfigurations with Hydra, Cain & Abel and Metasploit for credential harvesting, password cracking and privilege escalation. Compromised privileged accounts, achieved system-level access and dumped password hashes. Validated chained attack paths from reconnaissance to post-exploitation, produced proof-of-concept exploits and risk ratings of findings and documented methodology, attack paths, compromised assets and technical findings with remediation recommendations in a structured report.",
-            "takeaways": [
-              "Enumerated 20+ exposed services and 50 user accounts using Nmap and Nessus.",
-              "Documented methodology, chained attack paths and risk ratings in structured report."
-            ]
-          },
-          {
-            "content": "Achieved full domain compromise across both servers by exploiting validated vulnerabilities, including metasploit WinRM and Windows SMB exploits, a metasploit HTTP File Server RCE exploit and a mail server authentication bypass exploit. Extracted password hashes and gained authenticated access to 40 user accounts through chained credential attacks. Identified weaknesses in Active Directory, authentication, permissions and exposed services and delivered practical hardening recommendations. Deepened understanding of Windows Active Directory security, attack surface reduction and defence-in-depth through hands-on exploitation and root cause analysis.",
-            "takeaways": [
-              "Exploited validated vulnerabilities with Metasploit and performed password cracking.",
-              "Deepened Windows Active Directory domain and security configuration knowledge."
-            ]
-          }
-        ],
-        "skills": ["nmap", "Nessus", "pentesting methodology", "Windows Active Directory", "metasploit", "risk rating", "remediation recommendations", "Root cause analysis", "structured reporting", "kali linux", "enumeration", "security configuration", "password cracking", "credential harvesting"]
+        "specific": [
+          "Improved practical web application pentesting skills using the OWASP Testing Guide as a structured methodology",
+          "Gained hands-on experience exploiting SQLi, XSS, broken authentication, session hijacking and business logic vulnerabilities",
+          "Learned how to validate automated scan results manually and chain vulnerabilities into realistic attack scenarios"
+        ]
       },
       "project-7": {
-        "title": "Black-Box Web Application Pentest",
-        "type": "Academic Project",
-        "date": "2025",
-        "highlights": [
+        "title": "Linux Home Server",
+        "summary": "Deployed and maintained a self-hosted Raspberry Pi Linux server for 3+ years, providing remote file access and backup services through Nextcloud, SMB and OpenVPN. Secured and administered the environment entirely through CLI-based Linux system administration, hardening and monitoring practices.",
+        "general": [
+          "Deployed and configured Nextcloud, SMB and OpenVPN services on a Raspberry Pi-based Linux server.",
+          "Applied system hardening measures, such as iptables and fail2ban configurations, SSH security best practices and user management and least privilege access control.",
+          "Performed 30+ monthly maintenance cycles including updates and upgrades, troubleshooting, log review and basic network traffic review.",
+          "Managed the environment through CLI/Bash administration, including shell scripts for automatic updates and service monitoring.",
+          "Created comprehensive technical documentation of setup and configuration steps for reproducibility and faster issue resolution."
+        ],
+        "specific": [
           [
-            "OWASP",
-            "Testing Guide"
+            "Gained hands-on experience hardening Linux systems across different system areas and reducing attack surface in a self-hosted environment.",
+            "Learned secure remote-access practices and VPN configuration with OpenVPN.",
+            "Improved operational security skills through continuous monitoring, troubleshooting and log analysis."
           ],
           [
-            "6",
-            "Vulnerability Domains"
-          ],
-          [
-            "Combination",
-            "Automated & Manual"
+            "Strengthened Linux administration and command-line skills through 3+ years of hands-on system management.",
+            "Gained experience deploying and maintaining infrastructure services for file sharing, backups and remote access.",
+            "Developed structured troubleshooting and technical documentation practices for reliable system operation and reproducible setups."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Conducted an end-to-end black-box penetration test of a vulnerable online shop web application in a lab environment as part of university studies. Researched suitable methodologies and selected the OWASP Web Security Testing Guide. Combined automated vulnerability discovery with manual validation and exploitation to demonstrate realistic attack chains. Documented methodology, findings and remediation recommendations in a structured report.",
-            "takeaways": [
-              "Conducted end-to-end black-box web application pentest of an online shop.",
-              "Used OWASP Web Security Testing Guide, combining automated & manual testing."
-            ]
-          },
-          {
-            "content": "Tested an online shop web application with the aim of finding as many weaknesses as possible. Researched established methodologies and followed the selected one throughout the test. Adapted the methodology to the black-box setting, since source code and privileged access were not available. Covered 6 core OWASP testing domains and documented approach, findings and remediation recommendations in structured report. Left some areas, such as fuzzing of user inputs, only partially tested due to time constraints. ",
-            "takeaways": [
-              "Adapted the selected methodology to black-box settings and defined the scope.",
-              "Covered 6 OWASP testing domains, documenting approach, findings and exploits."
-            ]
-          },
-          {
-            "content": "Performed reconnaissance, enumeration, web application mapping and attack surface analysis. Assessed Identity Management, Authentication, Authorisation, Session Management, Input Validation and Business Logic. Performed vulnerability scans, separating genuine issues from automated scan findings. Used 15+ tools, including Burp Suite, OWASP ZAP, Nessus, Nmap, Gobuster, Nikto, Wapiti, SQLMap, Weevely and BeEF, alongside manual testing. Exploited SQL injection, Local File Inclusion (including backdoor deployment), XSS with BeEF browser hooks, CSRF, session management weaknesses, privilege escalation and business logic flaws, demonstrating realistic attack chains. Produced proof-of-concept exploits and risk-rated findings and documented attack paths and remediation recommendations in a structured report.",
-            "takeaways": [
-              "Used 15+ tools and manual testing, exploiting SQL injection, LFI, XSS and CSRF.",
-              "Performed vulnerability scans, validated findings and demonstrated attack paths."
-            ]
-          },
-          {
-            "content": "Confirmed 8 exploitable vulnerability categories through manual validation and proof-of-concept exploitation. Demonstrated end-to-end offensive security capability by successfully chaining multiple vulnerabilities into realistic attack scenarios. Delivered practical remediation guidance, discussing the overall security posture of the web application. Gained experience in researching methodologies independently and adapting them to a given scope. Gained hands-on experience in conducting an end-to-end black-box pentest, combining automated and manual testing.",
-            "takeaways": [
-              "Confirmed 8 exploitable vulnerability categories with proof-of-concept exploitation.",
-              "Independently researched and adapted methodology defined by black-box approach."
-            ]
-          }
-        ],
-        "skills": ["OWASP guide", "OWASP top 10", "vulnerability scanning", "manual validation", "attack chains", "structured reporting", "remediation recommendations", "Nessus", "enumeration", "Burp Suite", "OWASP Zap", "SQL Injection", "XSS", "CSRF", "LFI", "privilege escalation", "logic flaws", "risk rating"]
+        ]
       },
       "project-8": {
-        "title": "Information Security Concept for Energy Companies",
-        "type": "Academic Project",
-        "date": "2024",
-        "highlights": [
+        "title": "Cryptanalysis of DiCal-IDEA implementation (Bachelor Thesis)",
+        "summary": "Conducted a structured cryptographic security assessment of the proprietary DiCal-IDEA encryption used in the POCSAG protocol for BOS paging systems. Evaluated 236 ciphertext samples with associated timestamp metadata using ciphertext-only analysis, protocol correlation and hypothesis-driven cryptanalysis to assess message structures, encryption mechanisms, IV handling and replay protection under limited implementation knowledge, followed by threat modelling of potential attack vectors.",
+        "general": [
+          "Researched publicly available cryptographic literature, protocol specifications and existing analyses related to the IDEA cipher and proprietary DiCal-IDEA implementations.",
+          "Evaluated 236 ciphertext samples with associated timestamp metadata and conducted protocol correlation across multiple metadata sources to identify recurring protocol characteristics and transmission patterns.",
+          "Developed and validated 4 independent cryptographic hypotheses using exclusion-based cryptanalysis, covering message structure, cipher mode of operation, IV generation, timestamp integration and replay protection.",
+          "Applied ciphertext-only analysis and systematic elimination techniques to identify technically plausible implementation scenarios despite the absence of plaintext or full implementation documentation.",
+          "Performed threat modelling covering encryption implementation, IV handling and replay protection, assessing potential weaknesses and attack vectors."
+        ],
+        "specific": [
           [
-            "31",
-            "Security Assets"
+            "Identified multiple plausible attack vectors against proprietary cryptographic implementation through protocol analysis and threat modelling.",
+            "Evaluated exploitation feasibility under ciphertext-only conditions without access to source code, plaintext or implementation details.",
+            "Produced evidence-based security assessments supporting the evaluation of cryptographic robustness and potential exploitation scenarios."
           ],
           [
-            "2",
-            "Companies"
-          ],
-          [
-            "Complete",
-            "Security Proposal"
+            "Correlated encrypted communications using timestamps and protocol metadata to support structured analysis of encrypted traffic.",
+            "Produced evidence-based technical findings from encrypted datasets without plaintext availability using reproducible analytical methodologies.",
+            "Delivered structured technical reporting documenting protocol artifacts, analytical evidence and validated investigative findings."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Developed an information security proposal for a fictional energy production company and its smaller operational subsidiary as part of university studies. Covered governance, risk assessment, security measures and contingency planning in one integrated concept. Prepared both companies for a planned certification process.",
-            "takeaways": [
-              "Developed an information security proposal for 2 companies with planned certification.",
-              "Covered governance, risk assessment, security measures and contingency planning."
-            ]
-          },
-          {
-            "content": "Gathered and analysed requirements from basic company information and a simulated meeting with a company representative. Collected details on cybersecurity personnel and budget, password policies and protection mechanisms, asset inventories, physical security, working-from-home policies and incident response plans. Treated the parent company and its subsidiary as one connected scope, with the subsidiary as an operational part of the overall proposal. Aimed to strengthen the security posture within the budget constraints and to prepare for certification.",
-            "takeaways": [
-              "Gathered requirements and details on companies' information security posture.",
-              "Treated both companies as one connected scope, acknowledging budget constraints."
-            ]
-          },
-          {
-            "content": "Recommended an enterprise information security policy (EISP) defining stakeholders, responsibilities and resources, with statistical references for budget allocation. Created an asset inventory of 21 assets for the parent company and 10 for the subsidiary, including version identifiers, classification and location. Prioritised assets by sensitivity, security needs and importance (each on a 1 to 3 scale) and mapped them to predefined threat categories. Rated risks by priority, existing controls, potential impact, likelihood and uncertainty, each with its own scale. Proposed security measures grouped by similarity, covering policies, awareness training, physical security (CCTV, access cards), digital controls (IDPS, firewalls, VPN) and legal requirements such as data privacy. Defined contingency plans for incidents such as malware attacks, software exploitation and physical failures. Prepared certification checklists.",
-            "takeaways": [
-              "Created prioritised asset inventory and performed threat mapping and risk-rating.",
-              "Proposed security measures covering awareness, physical and digital controls."
-            ]
-          },
-          {
-            "content": "Delivered a complete security proposal covering governance, risk assessment, controls, contingency planning and certification preparation for a company group. Gained experience in risk-based security planning, from asset inventory to prioritised measures. Learned to tailor recommendations to company size, budget and regulatory requirements.",
-            "takeaways": [
-              "Delivered complete security proposal including governance and contingency planning.",
-              "Gained experience in risk assessment and adapting to company-specific requirements."
-            ]
-          }
-        ],
-        "skills": ["SecSDLC", "ISO 27001", "NIST CyberSecurity Framework", "governance", "security policies", "risk assessment", "security measures", "contingency planning", "certification preparation", "requirements analysis", "physical security", "password policies", "incident response", "responsibility evaluation", "asset inventory", "risk rating", "asset prioritisation"]
-      },
-      "project-9": {
-        "title": "Machine Learning Network Packet Classifier",
-        "type": "Academic Project",
-        "date": "2025",
-        "highlights": [
-          [
-            "4 Classifiers",
-            "Random Forest"
-          ],
-          [
-            "75%",
-            "Accuracy"
-          ],
-          [
-            "10",
-            "Categories"
-          ]
-        ],
-        "parts": [
-          {
-            "content": "Developed and compared four random forest classifiers for multi-class network packet classification as part of university studies. Targeted a fictional company without dedicated cybersecurity staff that needed a machine learning tool to support attack detection and prevention. Implemented the models in Python with scikit-learn, imbalanced-learn (SMOTE), pandas, NumPy, Matplotlib and Seaborn. Evaluated them per class with classification reports and precision-recall AUC.",
-            "takeaways": [
-              "Developed 4 random forest classifiers using Python and machine learning packages.",
-              "Evaluated classifiers with established metrics to support attack detection & prevention."
-            ]
-          },
-          {
-            "content": "Addressed a fictional company whose size and budget do not allow dedicated cybersecurity personnel and who therefore needed a tool to evaluate network packets and predict on future network data. Worked with a training dataset of 175,341 rows and a test dataset of 82,327 rows, each with 43 columns and 10 traffic categories (Normal plus nine attack types). Solved a supervised multi-class classification task with free choice of algorithm and parameters. Selected random forest despite its higher complexity and computational cost. Evaluated the models' performance in the second part of the project.",
-            "takeaways": [
-              "Handled 2 datasets with up to 175,341 rows and 43 columns, including 10 categories.",
-              "Selected appropriate algorithm based on requirements and drawbacks."
-            ]
-          },
-          {
-            "content": "Examined both datasets, removed duplicate rows (no missing values) and separated target and features. Label-encoded the target and one-hot encoded categorical features to avoid order assumptions. Identified many outliers and strongly imbalanced categories. Chose random forest for its handling of large, high-dimensional, multi-class data, its robustness to outliers and its ability to cope with imbalance. Tuned 8 hyper-parameters, including n_estimators, class_weight and max_depth. Built four models, namely a baseline, a SMOTE-resampled model, a baseline tuned with randomised and grid search and tuned SMOTE variants. Compared them using precision, recall, F1 and precision-recall AUC per class.",
-            "takeaways": [
-              "Evaluated and prepared datasets, defining the algorithm and task requirements.",
-              "Tuned 8 hyper-parameters and compared 4 models based on established metrics."
-            ]
-          },
-          {
-            "content": "Identified the baseline as the best model with 75% accuracy, 0.78 weighted F1 and 0.52 macro F1, while all other models stayed below 70% (SMOTE model: 69%). Detected Normal, Generic, Exploits and Reconnaissance reliably (F1 0.78 to 0.91), but struggled with rare classes such as Analysis, Backdoor, DoS and Worms (F1 below 0.30). Learned that SMOTE raised recall for rare classes (e.g. Worms from 0.16 to 0.50) but lowered precision and overall accuracy. Proposed feature selection, removal of correlated features and neural networks as next steps. Grid search on the resampled data was not feasible due to limited laptop computing power. Gained a foundational understanding of machine learning algorithms and their use cases and tuning possibilities.",
-            "takeaways": [
-              "Identified the best model (75% accuracy) despite drawbacks detecting rare classes.",
-              "Gained foundational experience of machine learning algorithms and parameter tuning."
-            ]
-          }
-        ],
-        "skills": [
-          "Python", "random forest", "parameter tuning", "classification report", "classification", "supervised learning", "multi-class", "pre-processing", "label encoding", "one-hot encoding", "resampling", "hyper-parameter selection", "grid search"]
-      },
-      "project-10": {
-        "title": "Self-Hosted Linux Server",
-        "type": "Personal Project",
-        "date": "2022 - 2026",
-        "highlights": [
-          [
-            "30+ Monthly",
-            "Maintenance Cycles"
-          ],
-          [
-            "Local",
-            "Cloud & Network Drive"
-          ],
-          [
-            "Linux",
-            "Admin & Hardening"
-          ]
-        ],
-        "parts": [
-          {
-            "content": "Deployed and maintained a self-hosted Raspberry Pi Linux server for 3+ years, providing remote file access from multiple devices within the local network and backup services through Nextcloud and SMB. Later restructured the server for streaming of streaming services. Administered, secured and monitored the entire environment through the command line.",
-            "takeaways": [
-              "Maintained self-hosted Linux server with local cloud for file access and backups.",
-              "Secured and monitored the environment through the command line."
-            ]
-          },
-          {
-            "content": "Needed access to files and photos from devices with different operating systems as part of a backup strategy. Researched solutions and selected Nextcloud as an open-source, cross-platform option. Chose a Raspberry Pi 4 with Raspberry Pi OS for convenience and budget reasons. Added an SMB share for automatic network drive backups. Restricted access deliberately to the local network and limited internet access to updates. Later redefined the requirements, restructured the server for streaming through OpenVPN and adapted the firewall rules to allow safe streaming.",
-            "takeaways": [
-              "Selected a Raspberry Pi 4 with Nextcloud (open-source cloud) and SMB share.",
-              "Later restructured server to streaming device, including OpenVPN network connection."
-            ]
-          },
-          {
-            "content": "Deployed and configured Nextcloud and SMB for file access and backups and OpenVPN for streaming. Configured the router to assign a static IP address. Hardened the system with iptables, fail2ban, SSH hardening, user management and least-privilege access control. Automated updates and service monitoring with Bash scripts. Completed 30+ monthly maintenance cycles covering updates and upgrades, backup management, troubleshooting, log reviews and basic network traffic reviews. Documented setup and configuration steps for reproducibility and faster issue resolution.",
-            "takeaways": [
-              "Hardened the system with security measures and automated updates and monitoring.",
-              "Completed 30+ monthly maintenance cycles and documented setup for reproducibility."
-            ]
-          },
-          {
-            "content": "Operated a reliable, secure server for 3+ years with consistent service availability and data integrity. Gained hands-on experience in hardening Linux systems across different system areas and reducing the attack surface of a self-hosted environment. Improved operational security skills through continuous monitoring, troubleshooting and log analysis. Developed structured troubleshooting and documentation practices for reproducible setups.",
-            "takeaways": [
-              "Operated server for 3+ years with different setups, ensuring consistent availability.",
-              "Gained experience administering, troubleshooting and hardening Linux systems."
-            ]
-          }
-        ],
-        "skills": ["Nextcloud", "SMB", "Linux", "Raspberry Pi", "remote file access", "local cloud", "OpenVPN", "linux administration", "server hardening", "continuous monitoring", "log review", "network traffic review", "troubleshooting", "access restriction", "service availability", "technical documentation", "reproducibility", "automated maintenance"]
-      },
-      "project-11": {
-        "title": "Cisco CCNA Routing & Switching Course",
-        "type": "Academic Course",
-        "date": "2020",
-        "highlights": [
-          [
-            "Certificate",
-            "Completed"
-          ],
-          [
-            "10+",
-            "Network Topologies"
-          ],
-          [
-            "Advanced",
-            "Networking Skills"
-          ]
-        ],
-        "parts": [
-          {
-            "content": "Completed the voluntary Cisco CCNA Routing & Switching: Introduction to Networks course through the Cisco Networking Academy at university. Configured, tested and troubleshot network environments in hands-on labs using Cisco hardware and Packet Tracer. Applied networking fundamentals including TCP/IP, subnetting, switching, routing, VLANs and WAN technologies.",
-            "takeaways": [
-              "Completed a voluntary Cisco CCNA Routing & Switching certificate via university.",
-              "Configured, tested and troubleshot multiple physical & simulated network environments."
-            ]
-          },
-          {
-            "content": "Enrolled in a voluntary Netacad course offered through the university to deepen networking knowledge alongside the studies. Limited the scope to part one of the course track (Introduction to Networks) due to time constraints and earned the complete certificate for this part. Covered the networking fundamentals through theory, simulations and labs on physical Cisco devices.",
-            "takeaways": [
-              "Enrolled in voluntary Netacad course to deepen networking knowledge.",
-              "Covered networking fundamentals through theory, simulations and physical labs."
-            ]
-          },
-          {
-            "content": "Configured and tested Cisco-based network environments using routers, switches and Packet Tracer, building and validating 10+ small-to-medium topologies. Applied TCP/IP, the OSI model, subnetting, VLANs, switching and routing principles to design multi-subnet networks with reliable end-to-end connectivity. Configured Cisco routers and switches via CLI as well as Windows endpoints through the GUI, including IP addressing, device setup and basic network administration. Implemented routing, WAN connectivity and wireless scenarios while analysing hardware-level data transmission. Diagnosed and resolved connectivity issues through structured troubleshooting and CLI-based analysis, restoring network functionality.",
-            "takeaways": [
-              "Configured and tested 10+ small-to-medium topologies with subnetting and VLANs.",
-              "Troubleshot Cisco routers and Windows endpoints to resolve connectivity issues."
-            ]
-          },
-          {
-            "content": "Built and validated 10+ network topologies in lab and simulation environments with reliable end-to-end connectivity. Resolved connectivity issues across multiple multi-subnet environments and earned the Netacad certificate for Introduction to Networks. Strengthened analytical problem-solving through systematic fault identification and resolution. Gained a solid foundation in network design, addressing and troubleshooting as a basis for further networking and security topics.",
-            "takeaways": [
-              "Validated multiple network topologies, ensuring reliable end-to-end connectivity.",
-              "Gained hands-on knowledge in network design, troubleshooting and problem-solving."
-            ]
-          }
-        ],
-        "skills": ["Routing", "switching", "Cisco hardware", "windows clients", "VLAN", "WAN", "local network", "ip addressing", "subnetting", "troubleshooting", "CLI administration", "wireless connection", "GUI administration", "connectivity analysis", "network design"]
+        ]
       }
     }
   },
   "experiences": {
     "keys": {
-      "title": "Experience",
-      "subtitle": "Professional Journey",
-      "navigation": [
-        "Overview",
-        "Problem & Scope",
-        "What I Did",
-        "Results & Learnings"
-      ],
-      "sublabel": "Key Takeaways",
-      "skills": "Skills & Tools",
-      "filter": "Filter by"
+      "general-title": "What I did",
+      "specific-labels": {
+        "DF": "Digital Forensics Skills",
+        "IR": "Incident Response Skills",
+        "DR": "DFIR Skills",
+        "SE": "Security Engineering Skills",
+        "SD": "Software Development Skills",
+        "PT": "Pentesting Skills",
+        "IT": "IT Skills",
+        "DP": "Data Privacy Skills"
+      }
     },
     "values": {
       "experience-1": {
         "title": "Cybersecurity Student Assistant (Part-Time)",
-        "type": "Hochschule Ravensburg-Weingarten, Weingarten, GER",
-        "date": "May 2022 - Feb 2023",
-        "highlights": [
+        "summary": "Designed and secured a penetration testing training environment featuring realistic attack scenarios, hands-on exercises and controlled responsible disclosure workflows. Developed supporting documentation, operational procedures and security controls to enable a structured and secure training platform.",
+        "company": "Hochschule Ravensburg-Weingarten",
+        "time": "May 2022 - February 2023",
+        "location": "Weingarten, GER",
+        "general": [
+          "Designed a penetration testing lab architecture with realistic attack scenarios and offensive security exercises.",
+          "Developed structured training documentation and methodology-based exercise materials.",
+          "Defined security controls including firewall (iptables) rules, user management, access control restrictions and SSH security best practices for the training environment.",
+          "Designed a responsible disclosure process and documented disclosure policies for controlled security testing activities.",
+          "Created comprehensive technical documentation of the server setup to enable ongoing maintenance and expansion."
+        ],
+        "specific": [
           [
-            "3-Tier",
-            "Architecture"
+            "Developed a structured framework for realistic penetration testing exercises and attack simulations.",
+            "Designed training scenarios aligned with common penetration testing methodologies and offensive security workflows.",
+            "Expanded understanding of attack path design, adversary simulation and practical training environment development."
           ],
           [
-            "Top 10",
-            "OWASP"
-          ],
-          [
-            "Linux",
-            "Hardening"
+            "Defined security architecture concepts including access control, system boundaries and permission management.",
+            "Applied security engineering principles to balance usability and risk reduction.",
+            "Strengthened knowledge of trust boundaries, operational security controls and secure environment design."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Designed and secured the foundation of a three-tier, Linux-based cybersecurity training server for university students. Participants first discover the exposed services, then work through guided exercises and finally attack real, live applications to find genuine vulnerabilities. Architecture, hardening, operating policies and documentation were completed and development of the first exercises began. The project was discontinued when its academic supervisor left the university and no successor took over.",
-            "takeaways": [
-              "Designed a three-tier Linux training server for university students.",
-              "Hardened server with discoverable ports, guided exercises and live applications."
-            ]
-          },
-          {
-            "content": "The project aimed to provide students with a controlled environment to gain hands-on experience with real-world web application and infrastructure vulnerabilities while helping selected live applications identify and address security weaknesses. A hardened host with restricted access and isolated training environments was provided for network scanning, practising common vulnerabilities and attack techniques, featuring a defined process for responsibly disclosing findings.",
-            "takeaways": [
-              "Students lacked secure environments for practicing web and infrastructure attacks.",
-              "Provided restricted host, isolated labs, vulnerability testing and responsible disclosure."
-            ]
-          },
-          {
-            "content": "Configured iptables to secure the server, closed non-essential ports and hardened SSH according to best practices. Implemented port knocking and tested access controls with Nmap and netcat. Enforced secure password policies, restricted root access and established a dedicated admin account for privilege separation. Created technical documentation covering server architecture, setup and operational procedures. Designed learning exercises based on OWASP Top 10 with instructional texts, explanations, featuring user accounts, passwords and hints for live applications. Developed practical challenges covering SQL injection, phishing via a dedicated email account, password cracking and injection and logic flaws using Burp Suite. Created policies to maintain live applications on their latest versions to expose students to new vulnerabilities and established a reporting process via a dedicated server email account, allowing only the first student to report each finding to prevent duplicate submissions.",
-            "takeaways": [
-              "Hardened Linux server with firewall and access restrictions and verified with Nmap.",
-              "Designed OWASP-based exercises (SQL injection, phishing) and a reporting process."
-            ]
-          },
-          {
-            "content": "Delivered a secured and documented foundation for a university training lab encompassing server architecture, setup, operating policies and a responsible disclosure process, using a dedicated GitHub repository. The exercises were only started and the lab was never deployed. The project provided practical experience in Linux server hardening, network security and the design of controlled environments for hands-on cybersecurity training.",
-            "takeaways": [
-              "Delivered documented server architecture, security policies and setup.",
-              "Gained practical experience in Linux hardening and network security."
-            ]
-          }
-        ],
-        "skills": ["Linux", "Network Security", "Server Hardening", "iptables", "Nmap", "Burp Suite",
-        "OWASP Top 10", "SSH Hardening", "Technical Documentation", "Responsible Disclosure"]
+        ]
       },
       "experience-2": {
-        "title": "Data Privacy & Security Intern (Full-Time)",
-        "type": "Hochschule Ravensburg-Weingarten, Weingarten, GER",
-        "date": "Sep 2021 - Jan 2022",
-        "highlights": [
+        "title": "Data Privacy & Security Intern (Full-time)",
+        "summary": "Supported GDPR compliance and web application security initiatives within a university environment by analysing data processing activities, assessing PII-related risks, conducting scoped vulnerability assessments and collaborating with administrators to strengthen data protection controls and security posture.",
+        "company": "Hochschule Ravensburg-Weingarten",
+        "time": "September 2021 - January 2022",
+        "location": "Weingarten, GER",
+        "general": [
+          "Conducted comprehensive research on GDPR requirements, European data privacy regulations and relevant legal case law to support compliance assessments.",
+          "Analysed institutional data flows and mapped personal data processing activities to identify compliance obligations and privacy risks.",
+          "Created and maintained Records of Processing Activities (RoPA) documentation and supported GDPR governance processes.",
+          "Assessed university web applications to identify PII collection, processing and storage points, evaluating associated privacy and security risks.",
+          "Performed scoped web application vulnerability assessments, triaged findings based on risk and impact, and collaborated with system administrators to support remediation efforts."
+        ],
+        "specific": [
           [
-            "11",
-            "Functional Areas"
+            "Assessed personal data processing activities across 11 functional areas of a university web application, identifying PII processing points and associated privacy risks.",
+            "Analysed institutional data flows and supported GDPR compliance efforts through the creation of RoPA documentation and data processing assessments.",
+            "Improved visibility into personal data handling practices by mapping data processing activities and evaluating compliance of GDPR principles."
           ],
           [
-            "2",
-            "Web Apps"
-          ],
-          [
-            "GDPR",
-            "Legal Research"
+            "Conducted scoped security assessments across 2 university web applications, identifying vulnerabilities and security weaknesses affecting web-facing services.",
+            "Reported 5 validated security findings through a structured responsible disclosure process, enabling risk-based remediation by system administrators.",
+            "Performed vulnerability triage and impact assessment to prioritise remediation efforts and reduce exposure to identified application security risks."
           ]
-        ],
-        "parts": [
-          {
-            "content": "Supported GDPR compliance and web application security initiatives within a university environment, combining independent research into European and German data protection legislation with practical privacy assessments and collaborative security testing. Applied regulatory knowledge to assess personal data processing activities, identify compliance gaps and strengthen application security.",
-            "takeaways": [
-              "Researched European and German data protection legislation.",
-              "Applied findings through privacy assessments and collaborative security testing."
-            ]
-          },
-          {
-            "content": "The university required greater visibility into personal data processing activities, potential GDPR compliance gaps and web application security risks. The scope encompassed an in-depth assessment of one university web application, including comprehensive documentation of PII data flows and processing activities, as well as a basic vulnerability assessment to identify potential security weaknesses and improve the application's overall data protection and security posture. In addition, an initial assessment of a second university web application was conducted.",
-            "takeaways": [
-              "Addressed limited transparency in university data processing.",
-              "Conducted security & privacy assessment of two web applications."
-            ]
-          },
-          {
-            "content": "Independently researched the GDPR, BDSG, relevant legal terminology and additional European and national data protection legislation. Applied regulatory requirements to practical GDPR assessments, including data-flow mapping, PII identification, privacy risk evaluation and RoPA (Record of Processing Activities) documentation. Collaborated with a system administrator on scoped vulnerability assessments, jointly investigating, validating and reporting security findings, coordinating remediation efforts and regularly updating the supervising Data Protection Officer (DPO) on findings and progress.",
-            "takeaways": [
-              "Mapped data flows, identified PII and documented privacy risks.",
-              "Conducted collaborative vulnerability assessments and coordinated with stakeholders."
-            ]
-          },
-          {
-            "content": "Assessed personal data processing across 11 functional areas and supported GDPR compliance through structured data-flow analysis and RoPA documentation. Collaboratively assessed two university web applications, identifying and responsibly reporting five validated vulnerabilities and coordinating risk-based remediation. Strengthened expertise in data protection legislation, privacy risk assessment and application security while developing practical skills in independent research, technical investigation, cross-functional collaboration, stakeholder communication and remediation coordination.",
-            "takeaways": [
-              "Assessed 11 functional areas (5 vulnerabilities) and documented GDPR compliance.",
-              "Developed expertise in privacy risks, security and stakeholder coordination."
-            ]
-          }
-        ],
-        "skills": ["GDPR", "PII Identification", "Risk Assessment", "Legal Research", "Data Flow Mapping", "Web Application Security", "Burp Suite", "XSS", "CSRF", "Remediation Coordination", "Independent Learning", "Cross-Functional Collaboration", "Stakeholder Communication"]
+        ]
       },
       "experience-3": {
-        "title": "Software Developer – Forensic Lab Equipment (Part-Time) ",
-        "type": "Attestor Forensics GmbH, Bad Wurzach, GER",
-        "date": "May 2021 - Aug 2022",
-        "highlights": [
-          [
-            "C#",
-            "Legacy Modernisation"
+        "title": "Software Developer - Forensic Lab Equipment (Part-time)",
+        "summary": "Independently refactored and extended a legacy C# desktop application used for forensic lab equipment log processing. Improved code structure, redesigned GUI-based data visualisation and rebuilt documentation while collaborating with hardware and sales stakeholders.",
+        "company": "Attestor Forensics GmbH ",
+        "time": "May 2021 - August 2021",
+        "location": "Bad Wurzach, GER",
+        "general": [
+          "Independently refactored and extended a legacy C# Windows desktop application used for forensic log processing.",
+          "Restructured existing code and applied design patterns to improve maintainability, readability and data handling.",
+          "Redesigned the GUI-based log visualisation to make data easier to analyse and report.",
+          "Rebuilt technical documentation to reflect the updated system architecture and workflows.",
+          "Collaborated with hardware and sales stakeholders to ensure accurate data representation and user-friendly output while managing version control with SVN."
+        ],
+        "specific": [
+          "Gained hands-on experience working with and improving a legacy C# codebase independently.",
+          "Strengthened understanding of refactoring, software architecture and design patterns in a real production environment.",
+          "Improved communication skills by translating technical requirements into practical features and clear user-facing functionality."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "keys": {
+      "topSkills": "Top Skills",
+      "technical": "Technical Skills",
+      "transferable": "Transferable Skills",
+      "tools": "Tools & Platforms",
+      "languages": "Languages & Scripting"
+    },
+    "values": {
+      "DF": {
+        "topSkills": [
+          "Timeline Reconstruction",
+          "Cross-Source Correlation",
+          "Evidence Triage",
+          "Forensic Workflow Design",
+          "Investigation Reporting"
+        ],
+        "allSkills": {
+          "technical": [
+            "Disk Image Analysis",
+            "Mobile Device Data Analysis",
+            "Cryptographic Protocol Analysis",
+            "File System Analysis",
+            "Registry Artifact Analysis",
+            "Keyword Search",
+            "File Carving",
+            "Evidence Triage",
+            "Timeline Reconstruction",
+            "Artifact Correlation",
+            "Metadata Extraction",
+            "Chain of Custody",
+            "Forensic Workflow Design",
+            "Forensic Case Management",
+            "Investigation Reporting"
           ],
-          [
-            "Extended",
-            "Processing & Visuals"
+          "transferable": [
+            "Hypothesis-Driven Investigation",
+            "Cross-Source Correlation",
+            "Evidence-Based Reasoning",
+            "Pattern Recognition",
+            "Workflow Coordination",
+            "Information Organisation",
+            "Technical Requirement Analysis",
+            "Priority Management",
+            "Investigation Planning",
+            "Decision Support"
           ],
-          [
-            "Requirements",
-            "Coordination"
+          "tools": [
+            "Autopsy",
+            "Plaso",
+            "Foremost",
+            "TestDisk",
+            "ExifTool"
           ]
+        }
+      },
+      "SE": {
+        "topSkills": [
+          "Identity & Access Management",
+          "Secure System Architecture",
+          "Linux Server Hardening",
+          "Windows Security Configuration",
+          "Attack Surface Reduction"
         ],
-        "parts": [
-          {
-            "content": "Modernisation and functional extension of a legacy C# Windows desktop application (Windows Forms) for forensic hardware log analysis. The application processes hardware diagnostic and event logs containing operational measurements and environmental data, including parameters such as temperature and humidity relevant to forensic operations. The project focused on restructuring the legacy codebase, introducing a modular software architecture, extending log processing capabilities, implementing data transformation and localisation features and redesigning GUI components to improve data visualisation, interpretation and reporting.",
-            "takeaways": [
-              "Modernised a legacy C# Windows Forms app for forensic log analysis.",
-              "Added modular architecture, extended functionality and improved GUI visualisation."
-            ]
-          },
-          {
-            "content": "The existing application lacked a defined software architecture, modular structure and technical documentation. Application logic, GUI functionality and data processing were combined within a small number of files, resulting in redundant code and limited maintainability. The application also required functional extensions to process additional log fields, correctly interpret measurement values and present operational data through the GUI. The scope covered codebase restructuring, separation of presentation and business logic, implementation of new processing and visualisation features, internationalisation and comprehensive technical documentation.",
-            "takeaways": [
-              "The application lacked a clear architecture, modularity and maintainability.",
-              "Remodelled codebase and added features, visualisation and technical documentation."
-            ]
-          },
-          {
-            "content": "Analysed the legacy C# application and restructured it by creating a modular directory hierarchy, reorganising classes and functions by responsibility and separating GUI components from business logic. Removed redundant code and added new application functionality. Extended log processing to extract additional fields from hardware diagnostic and event logs, integrated the values into the GUI and tested their correct interpretation and display. Implemented measurement conversion functions, including temperature units, based on hardware engineering specifications. Redesigned GUI layouts and integrated diagrams, filters and custom data views according to sales requirements. Added multilingual support for international markets. Rebuilt the technical documentation from scratch, documenting individual classes and methods in an API-style format. Managed all source code changes with SVN.",
-            "takeaways": [
-              "Introduced modularity, advanced log parsing and functional conversion features.",
-              "Improved GUI with visual elements and added new languages for enhanced usability."
-            ]
-          },
-          {
-            "content": "Transformed the unstructured legacy codebase into a modular C# application with separated GUI and business logic, making it maintainable and extensible. Extended log processing with additional diagnostic and event data, added measurement conversions, improved data visualisation through redesigned diagrams, filters and views and delivered multilingual support for international markets. Established the first technical documentation for classes and methods. Collaborated cross-functionally with hardware engineering and sales, consolidated their differing requirements, defined the final requirements and implemented them as application features. Strengthened skills in requirements engineering, stakeholder communication, independent prioritisation, legacy system modernisation, software architecture and forensic log processing.",
-            "takeaways": [
-              "Modernised the codebase and enhanced features, visualisation and documentation.",
-              "Strengthened requirements engineering and cross-functional communication skills."
-            ]
-          }
+        "allSkills": {
+          "technical": [
+            "Linux Server Hardening",
+            "Windows Security Configuration",
+            "Identity & Access Management",
+            "Authentication Configuration",
+            "Active Directory Hardening",
+            "Remote Access Configuration",
+            "Firewall Configuration",
+            "Security Baseline Implementation",
+            "Audit Trail & Security Logging Design",
+            "Secure System Architecture",
+            "Attack Surface Reduction"
+          ],
+          "transferable": [
+            "Security Risk Analysis",
+            "Root Cause Analysis",
+            "Technical Communication",
+            "Security Documentation",
+            "Stakeholder Collaboration",
+            "Security-Focused Problem Solving",
+            "Security Workflow Design"
+          ],
+          "tools": [
+            "Wireshark",
+            "Netcat",
+            "VMware"
+          ]
+        }
+      },
+      "SD": {
+        "topSkills": [
+          "Secure Software Development",
+          "Full-Stack Application Development",
+          "Microservices Architecture",
+          "API Design & Integration",
+          "Database Design & Data Modelling"
         ],
-        "skills": ["C#", ".NET Framework", "Windows Forms (WinForms)", "Visual Studio", "Legacy System Modernisation", "Modular Software Architecture", "Forensic Log Parsing", "Data Transformation", "Data Visualisation", "Requirements Engineering", "Stakeholder Management", "Cross-functional Collaboration", "Technical Documentation"]
+        "allSkills": {
+          "technical": [
+            "Full-Stack Application Development",
+            "API Design & Integration",
+            "Microservices Architecture",
+            "Database Design & Data Modelling",
+            "Secure Software Development",
+            "Legacy System Refactoring",
+            "Modular Architecture Design",
+            "GUI Development",
+            "Design & Architecture Patterns",
+            "Audit Logging & Traceability",
+            "Data Integrity & Validation",
+            "CLI Tool Development",
+            "Structured Data Processing"
+          ],
+          "transferable": [
+            "Requirements Analysis",
+            "Technical Research",
+            "Usability & User-Centred Thinking",
+            "Independent Project Ownership",
+            "Analytical Thinking",
+            "Cross-Functional Collaboration",
+            "Problem Solving",
+            "Workflow Design"
+          ],
+          "tools": [
+            "Git",
+            "Docker",
+            "Docker Compose",
+            "FastAPI",
+            "React",
+            "Vue",
+            "PostgreSQL",
+            "MariaDB",
+            "SQLAlchemy",
+            "Keycloak"
+          ],
+          "languages": [
+            "Python",
+            "C#",
+            "Java",
+            "POSIX C",
+            "SQL",
+            "Bash",
+            "PowerShell"
+          ]
+        }
+      },
+      "PT": {
+        "topSkills": [
+          "Vulnerability Assessment",
+          "Business Logic Analysis",
+          "Information Gathering",
+          "Active Directory Enumeration",
+          "Structured Reporting"
+        ],
+        "allSkills": {
+          "technical": [
+            "OWASP Testing",
+            "Vulnerability Assessment",
+            "Findings Validation",
+            "Business Logic Analysis",
+            "Authentication & Authorisation Review",
+            "Session Management Security",
+            "Input Validation Testing",
+            "Information Gathering",
+            "Service Enumeration",
+            "Active Directory Enumeration",
+            "Privilege Escalation",
+            "Credential Harvesting",
+            "Security Misconfiguration Analysis",
+            "Structured Reporting"
+          ],
+          "transferable": [
+            "Analytical Thinking",
+            "Attention to Detail",
+            "Methodical Testing Approach",
+            "Responsible Disclosure Practices",
+            "Communication of Technical Findings",
+            "Critical Evaluation",
+            "Scenario Planning",
+            "Independent Research"
+          ],
+          "tools": [
+            "Burp Suite",
+            "OWASP ZAP",
+            "Wapiti",
+            "Metasploit",
+            "BeEF",
+            "Kali Linux",
+            "Nmap",
+            "Nessus",
+            "sqlmap",
+            "Weevely"
+          ]
+        }
+      },
+      "IT": {
+        "topSkills": [
+          "Server Administration",
+          "Service Deployment",
+          "Network Configuration",
+          "Network Troubleshooting",
+          "Command Line Administration"
+        ],
+        "allSkills": {
+          "technical": [
+            "Server Administration",
+            "System Maintenance",
+            "Network Configuration",
+            "Network Troubleshooting",
+            "Routing & Switching",
+            "Subnetting",
+            "VLAN Configuration",
+            "VPN Configuration",
+            "Service Deployment",
+            "Connectivity Diagnostics",
+            "System Monitoring",
+            "Infrastructure Documentation",
+            "Log Review",
+            "Command Line Administration",
+            "VM Setup & Management"
+          ],
+          "transferable": [
+            "Systematic Troubleshooting",
+            "Reproducible Configuration Documentation",
+            "Self-Directed Problem Solving",
+            "Infrastructure Planning",
+            "Process Organisation",
+            "Technical Problem Analysis",
+            "Workflow Documentation"
+          ],
+          "tools": [
+            "Cisco CLI",
+            "Packet Tracer"
+          ]
+        }
+      },
+      "DP": {
+        "topSkills": [
+          "GDPR Compliance",
+          "Data Flow Mapping",
+          "Risk Assessment",
+          "Threat Modelling",
+          "Privacy-by-Design Thinking"
+        ],
+        "allSkills": {
+          "technical": [
+            "GDPR Compliance",
+            "RoPA Documentation",
+            "Data Flow Mapping",
+            "PII Classification",
+            "PII Risk Analysis",
+            "Privacy Gap Identification",
+            "Processing Activity Documentation",
+            "Asset Inventory",
+            "Risk Assessment",
+            "Threat Modelling",
+            "Compliance & Security Awareness"
+          ],
+          "transferable": [
+            "Analytical Thinking",
+            "Statutory & Legal Reasoning",
+            "Privacy-by-Design Thinking",
+            "Research & Information Analysis",
+            "Risk-Based Decision Making",
+            "Cross-Functional Collaboration",
+            "Stakeholder Communication",
+            "Organisational & Planning Skills",
+            "Prioritisation & Process Coordination"
+          ]
+        }
       }
     }
   },
   "education": {
-    "keys": {
-      "title": "Education",
-      "subtitle": "Academic Background",
-      "navigation": [
-        "Academic Focus",
-        "Modules"
-      ],
-      "skills": "Skills & Tools",
-      "filter": "Filter by"
-    },
+    "keys": {},
     "values": {
       "education-1": {
-        "title": "Master of Science\nin Ethical Hacking & Cybersecurity",
-        "type": "Abertay University, Dundee, UK",
-        "date": "Sep 2024 - Aug 2025",
-        "highlights": [
-          [
-            "Distinction",
-            "Graduation"
+        "title": "Master of Science in Ethical Hacking & Cybersecurity",
+        "institution": "Abertay University",
+        "time": "September 2024 - August 2025",
+        "location": "Dundee, UK",
+        "grades": "Graduated with Distinction (avg: 4.07/4.5)",
+        "prize": "NCR Atleos Prize for Best Student of the Programme",
+        "summary": "Completed a Master's degree covering advanced cybersecurity topics including digital forensics, penetration testing, network security, basic malware analysis and incident response, basic information security governance and data privacy law.",
+        "thesis": "The master's thesis focused on designing a Digital Forensics Case Management Framework and Tool Prototype, optimising workflows, evidence handling and usability.",
+        "modules": {
+          "DF": [
+            "Computer Forensics Case Study",
+            "Malware Analysis (basic)",
+            "Incident Response & Risk Management (basic)"
           ],
-          [
-            "4.07/4.5",
-            "Average Grade"
+          "SE": [
+            "Network Security & System Hardening",
+            "Secure & Resilient Development & Systems"
           ],
-          [
-            "Best Student",
-            "Award Winner"
+          "SD": [
+            "Python Scripting"
+          ],
+          "PT": [
+            "System & Web Application Penetration Testing"
+          ],
+          "IT": [
+            "Introductory Machine Learning"
+          ],
+          "DP": [
+            "UK Data Privacy & Computer Law",
+            "Information Security (Theoretical Foundations)"
           ]
-        ],
-        "parts": {
-          "focus": {
-            "content": "Broad academic focus on cybersecurity and information security, with a particular specialisation in digital forensics and security assessments. Developed practical expertise in forensic investigations and expert witness reporting and gained hands-on experience conducting end-to-end systems and web application penetration tests. \n\nAdditional focus on vulnerability management, risk assessment, incident response fundamentals and malware analysis. Complementary knowledge of information security governance, risk management and established security frameworks, alongside academic and practical exposure to secure system design, secure software development, software testing and automation.",
-            "sublabel": "Master Thesis",
-            "thesis": [
-              "CAMAVITO: Digital Forensics Case & Evidence Management Tool",
-              "see Projects (Forensic Case Management Framework & Tool Architecture)"
-            ]
-          },
-          "modules": {
-            "DF": [
-              "Computer Forensics Case Study",
-              "Malware Analysis (basic)"
-            ],
-            "CP": [
-              "UK Data Privacy & Computer Law"
-            ],
-            "PT": [
-              "Systems & Web Application Pentesting"
-            ],
-            "GI": [
-              "Introductory Machine Learning"
-            ],
-            "SD": [
-              "Python Scripting",
-              "Secure & Resilient Systems"
-            ],
-            "VM": [
-              "Incident Response & Risk Management (basic)",
-              "Information Security (Theoretical Foundations)"
-            ],
-            "SA": [
-              "Network Security & System Hardening"
-            ]
-          }
-        },
-        "skills": ["Static & Dynamic Malware Analysis", "Ghidra", "SSDLC", "MITRE ATT&CK", "Design Patterns", "Fuzzing", "Code Review", "Behaviour Analysis", "Insider Threats", "SETA", "Authentication Management", "PEP 8", "Security Policies", "Governance", "Incident Response", "Risk Management"]
+        }
       },
       "education-2": {
-        "title": "Bachelor of Science\nin Applied Computer Science",
-        "type": "Hochschule Ravensburg-Weingarten, Weingarten, GER",
-        "date": "Oct 2017 - Aug 2023",
-        "highlights": [
-          [
-            "1.7",
-            "Final Grade"
+        "title": "Bachelor of Science in Applied Computer Science",
+        "institution": "Hochschule Ravensburg-Weingarten",
+        "time": "October 2017 - August 2023",
+        "location": "Weingarten, GER",
+        "grades": "Graduated 1.7 - Equivalent to UK Upper Second Class Honours (2:1)",
+        "summary": "Completed a Bachelor's degree building a broad foundation across software development, networking, system administration, databases, with lectures on AI, mobile forensics and European data privacy law.",
+        "thesis": "The bachelor's thesis involved a cryptographic analysis of a proprietary IDEA implementation.",
+        "modules": {
+          "DF": [
+            "Mobile Forensics Case Study"
           ],
-          [
-            "2:1",
-            "UK Honours Equivalent"
+          "SE": [
+            "Data & System Security"
           ],
-          [
-            "Cybersecurity",
-            "Specialisation"
+          "SD": [
+            "System Programming (Java, C)",
+            "App & Web Development",
+            "UI Design & Development",
+            "Software Engineering"
+          ],
+          "PT": [
+            "Manual Open-Source Web Application Security Assessment"
+          ],
+          "IT": [
+            "Networking & Internet",
+            "OS & System Administration",
+            "Artificial Intelligence"
+          ],
+          "DP": [
+            "European Data Privacy Law & Ethics"
           ]
-        ],
-        "parts": {
-          "focus": {
-            "content": "Broad-based IT education covering software and systems development, networking, operating systems and core computing concepts, with a focus on cybersecurity, digital forensics and data privacy. Developed competencies in software development (Java, C, Python), web and mobile development, system administration, networking and database design, alongside exposure to embedded systems, robotics and artificial intelligence.\n\nParticular emphasis on cybersecurity, including mobile forensics investigations and expert witness reporting, manual penetration testing and data and system security. Further specialisation through Cisco CCNA networking coursework and European data protection law, privacy and technology ethics.",
-            "sublabel": "Bachelor Thesis",
-            "thesis": [
-              "Cryptanalysis of Swissphone's DiCal-IDEA implementation",
-              "see Projects (Cryptanalysis of DiCal-IDEA Implementation)"
-            ]
-          },
-          "modules": {
-            "DF": [
-              "Mobile Forensics Case Study"
-            ],
-            "CP": [
-              "European Data Privacy Law & Ethics"
-            ],
-            "PT": [
-              "Manual Open-Source Web App Security Assessment"
-            ],
-            "VM": [
-              "Data & System Security"
-            ],
-            "SD": [
-              "System Programming (Java, C)",
-              "App & Web Development",
-              "UI Design & Development",
-              "Software Engineering"
-            ],
-            "SA": [
-              "Networking & Internet",
-              "OS & System Administration"
-            ],
-            "GI": [
-              "Artificial Intelligence"
-            ]
-          }
-        },
-        "skills": ["SCRUM", "Agile Development", "Git", "GDPR", "Data Processing Legal Grounds", "User Interfaces", "Regular Expressions", "DBMS", "Database Modelling", "Public Key Encryption", "Digital Signatures", "Shell Scripting", "Unix", "SSH"]
+        }
       }
     }
   },
-  "achievements": {
+  "certificates": {
     "keys": {
-      "title": "Achievements",
-      "subtitle": "Selected Milestones",
-      "categories": {
-        "RE": {
-          "label": "Research"
-        },
-        "AW": {
-          "label": "Award"
-        },
-        "CE": {
-          "label": "Certification"
-        }
+      "general-title": "What I did",
+      "specific-labels": {
+        "IT": "IT Skills"
       }
     },
     "values": {
-      "achievement-1": {
-        "category": "RE",
-        "title": "Paper on Digital Forensics Case Management",
-        "institution": "Abertay University, Dundee, UK",
-        "date": "Oct 2026",
-        "description": "Paper based on my master's thesis. Presents a framework and an open-source tool architecture for forensic case management that unifies procedural and technical requirements, ensures chain-of-custody integrity and separates forensically sensitive evidence from operational data. Validated via a proof-of-concept usability study.",
-        "status": "Under Review"
-      },
-      "achievement-2": {
-        "category": "AW",
-        "title": "Best Student Award",
-        "institution": "Abertay University, Dundee, UK",
-        "date": "Dec 2025",
-        "description": "Awarded the NCR Atleos Prize for the student who achieved a high level of performance and is considered to be the best student overall from the MSc Ethical Hacking and Cybersecurity programme.",
-        "status": "Awarded"
-      },
-      "achievement-3": {
-        "category": "CE",
-        "title": "CCNA: Introduction to Networks",
-        "institution": "Hochschule Ravensburg Weingarten • Cisco Networking Academy",
-        "date": "Sep 2020",
-        "description": "Completed foundational networking training covering network technologies, routing and switching, IP addressing and network device configuration. Gained practical skills in establishing network connectivity and monitoring small to medium-sized networks.",
-        "status": "Completed"
+      "certificate-1": {
+        "title": "CCNA Routing and Switching: Introduction to Networks",
+        "awarder": "Cisco Networking Academy",
+        "institution": "Hochschule Ravensburg-Weingarten",
+        "date": "September 2020",
+        "location": "Weingarten, GER",
+        "summary": "Completed the Cisco CCNA Routing & Switching: Introduction to Networks course through hands-on networking labs using Cisco hardware and Packet Tracer. Configured, tested and troubleshot network environments while applying networking fundamentals including TCP/IP, subnetting, switching, routing, VLANs and WAN technologies.",
+        "general": [
+          "Applied TCP/IP, OSI model, subnetting, VLANs, switching and routing concepts to design and configure network environments.",
+          "Configured Cisco routers and switches via CLI, including IP addressing, device setup and basic network administration.",
+          "Built and validated small-to-medium network topologies using Cisco hardware, Windows endpoints and Packet Tracer simulations.",
+          "Implemented routing, WAN connectivity and wireless networking scenarios while analysing hardware-level data transmission.",
+          "Diagnosed and resolved network connectivity issues through structured troubleshooting and connectivity testing."
+        ],
+        "specific": [
+          "Successfully built and validated 10+ small-to-medium network topologies in lab and simulation environments.",
+          "Strengthened analytical problem-solving skills through systematic network fault identification and resolution.",
+          "Demonstrated networking proficiency by successfully deploying and resolving connectivity issues across multiple multi-subnet environments."
+        ]
       }
     }
   },
   "references": {
     "keys": {
-      "title": "References",
-      "subtitle": "Professional Testimonials"
+      "title": "References"
     },
     "values": {
       "reference-1": {
@@ -1046,6 +1119,7 @@
   },
   "privacy": {
     "keys": {
+      "link": "/privacy.html",
       "title": "Privacy Statement",
       "website": "Website",
       "hosting": "Hosting",
@@ -1055,6 +1129,7 @@
       "subtitle": "This page explains if, how and by whom personal data is processed.",
       "website": "This website does not collect, store or process any personal data of visitors. This website does not use cookies or any form of tracking (incl. Google Analytics).\n\nThis website may contain links to third-party services such as LinkedIn or GitHub. When visiting those external websites, personal data and technical information, such as IP addresses, browser information or request data, may be automatically processed by the respective providers.\n\nPlease refer to their respective privacy policies for more details.",
       "hosting": "This website is hosted through GitHub Pages by\n\nGitHub Inc.\n88 Colin P Kelly Jr St\nSan Francisco, CA 94107\nUnited States.\n\nAs part of the hosting service, GitHub may process technical information such as IP addresses, browser type, request information and access times in server log files. This processing is necessary to ensure the availability, security and integrity of the website and is based on legitimate interests under Article 6(1)(f) UK GDPR.\n\nMore information, including your rights and how to exercise them, can be found in the",
+      "link": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
       "description": "GitHub Privacy Statement",
       "international": "Data may be transferred to servers located in the United States. According to GitHub, such transfers are based on the European Commission’s Standard Contractual Clauses (SCCs) and GitHub’s certification under the EU-U.S. Data Privacy Framework (including the UK Extension).",
       "updated": "Last updated: 13 May 2026"

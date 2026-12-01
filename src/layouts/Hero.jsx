@@ -1,15 +1,10 @@
-import { useState, useEffect } from "react";
-import { Box, Button, Grid, Stack, Paper, Typography, Card, CardActionArea } from "@mui/material";
+import { useState } from "react";
+import { Box, Button, Grid, Stack, Typography } from "@mui/material";
 import { useTranslation } from 'react-i18next';
 
-import LinkedIn from "../assets/LinkedIn.png";
-import GitHub from "../assets/GitHub.png";
+import HeroPaper from "../components/HeroPaper.jsx";
 
-import ContentCopyOutlinedIcon from '@mui/icons-material/ContentCopyOutlined';
-import CheckIcon from '@mui/icons-material/Check';
-import { email1, email2, gitHubLink, linkedInLink, NAVIGATION } from "../config.jsx";
-import { contactButtons, logoStyle } from "../theme/styles.jsx";
-import AboutCard from "../components/AboutCard.jsx";
+import Logo from "../assets/logo.png";
 
 /* Builds the Hero section layout */
 export default function Hero() {
@@ -22,234 +17,118 @@ export default function Hero() {
     /* Reads JSON hero object */
     const hero = t('hero', { returnObjects: true })
 
-    /* Reads JSON projects object */
-    const projects = t('projects', { returnObjects: true })
-
-    /* Reads JSON experiences object */
-    const experiences = t('experiences', { returnObjects: true })
-
     /*************************** Layout Building ***********************************/
 
-    /* Stores the active section with default "Home" */
-    const [activeSection, setActiveSection] = useState("home");
-
-    /* Builds the Navigation paper */
-    function createNavigation() {
+    /* Builds the About body */
+    function createAboutBody() {
         return (
-            <Paper sx={{ width: "100%", display: "flex" }}>
-                <Stack direction="column" sx={{ p: 0, pl: { xs: 0, md: 2 }, height: "100%", flexGrow: 1, backgroundColor: "background.default" }}>
-                    {/* Title*/}
-                    <Typography variant="paperTitle" sx={{ pb: 2 }}>
-                        {hero?.keys?.navigation?.title}
-                    </Typography>
-
-                    {/* Body */}
-                    <Box sx={{ flexGrow: 1, display: "flex" }}>
-                        <Grid container spacing={1}>
-                            {Object.entries(hero?.values?.navigation || {}).map(([id, section], index) => {
-                                const active = activeSection === id;
-                                const config = NAVIGATION[id];
-                                return (
-                                    <Grid size={{ xs: 6, md: 12 }} key={index}>
-                                        <Card variant="outlined" sx={{ height: "100%", borderRadius: 2, transition: "all 0.2s",
-                                            "&:hover": {
-                                                borderColor: "primary.main",
-                                                boxShadow: 3,
-                                                transform: "translateY(-2px)"
-                                            }}}>
-                                            <CardActionArea sx={{ height: "100%", cursor: config?.link ? "pointer" : "default" }} onClick={() => {
-                                                if (config?.link) {
-                                                    scrollToSection(id);
-                                                }
-                                            }}>
-                                                <Stack direction="row" spacing={1} sx={{ p: 1, alignItems: "center" }}>
-                                                    <Box sx={{ pl: 1, pr: 1, display: "flex", alignItems: "center", color: active ? "primary.main" : "text.secondary",
-                                                        transition: "color 0.2s ease" }}>
-                                                        {NAVIGATION[id]?.icon}
-                                                    </Box>
-
-                                                    <Stack spacing={0}>
-                                                        <Typography variant="paperBody"
-                                                                    sx={{
-                                                                        color: active ? "primary.main" : "text.default",
-                                                                        fontWeight: 600,
-                                                                        transition: "all 0.2s ease",
-                                                                        "&:hover": config?.link ? { color: "primary.main" } : {},
-                                                                    }}>
-                                                            {section.title}
-                                                        </Typography>
-
-                                                        <Typography variant="timelineLabel" sx={{ mt: 0.3 }}>
-                                                            {section.subtitle}
-                                                        </Typography>
-                                                    </Stack>
-                                                </Stack>
-                                            </CardActionArea>
-                                        </Card>
-                                    </Grid>
-                                );
-                            })}
-                        </Grid>
-                    </Box>
-                </Stack>
-            </Paper>
-        )
-    }
-
-    /* Builds the About paper */
-    function createAbout() {
-        return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flow-root" }}>
-
-                <Typography variant="paperTitle" sx={{ display: "block", px: 2 }}>
-                    {hero?.keys?.about?.title}
+            <Stack direction="column" spacing={1} sx={{ pt: 2, p: 2, pr: 6 }}>
+                <Typography variant="body1" sx={{ whiteSpace: 'pre-line' }}>
+                    {hero?.values?.about?.body}
                 </Typography>
-
-                <Stack spacing={2} useFlexGap={false} sx={{ display: "block", pt: 2 }}>
-                    {hero?.values?.about?.map((paragraph, index) => (
-
-                        <AboutCard key={index} title={hero?.keys?.about?.subtitles[index]} labelPosition={index % 2 === 0 ? "right" : "left"}>
-                            <Typography variant="paperBody">
-                                {paragraph}
-                            </Typography>
-                        </AboutCard>
-                    ))}
-                </Stack>
-            </Paper>
+                <Typography variant="body1" sx={{ fontStyle: "italic", pt: 2 }}>
+                    {hero?.values?.about?.remark}
+                </Typography>
+            </Stack>
         );
     }
 
-    /* Builds the Contact paper */
-    function createContact() {
+    /* Builds the Logo body */
+    function createLogoBody() {
         return (
-            <Paper sx={{ gridArea: "contact", p: 2, width: "100%", display: "flex", flexDirection: "column", alignItems: "start", gap: 1 }}>
-                {/* Title*/}
-                <Typography variant="paperTitle" sx={{ pb: 2 }}>
-                    {hero?.keys?.contact?.title}
-                </Typography>
-
-                {/* Email */}
-                <Button
-                    onClick={handleCopy}
-                    variant="contained"
-                    sx={contactButtons}
-                    startIcon={emailCopied ? <CheckIcon /> : <ContentCopyOutlinedIcon />}
-                >
-                    <Typography variant="paperBody">
-                        {emailCopied ? hero?.keys?.contact?.emailCopied : hero?.keys?.contact?.email}
-                    </Typography>
-                </Button>
-
-                {/* LinkedIn | GitHub */}
-                <Grid container spacing={1} sx={{ width: "100%" }}>
-                    <Grid size={6}>
-                        <Button
-                            variant="contained"
-                            href={linkedInLink}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={linkedInLink}
-                            sx={contactButtons}
-                        >
-                            <Box component="img" src={LinkedIn} alt="" sx={logoStyle} />
-                        </Button>
-                    </Grid>
-                    <Grid size={6}>
-                        <Button
-                            variant="contained"
-                            href={gitHubLink}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={gitHubLink}
-                            sx={contactButtons}
-                        >
-                            <Box component="img" src={GitHub} alt="" sx={logoStyle} />
-                        </Button>
-                    </Grid>
-                </Grid>
-            </Paper>
+            <Box
+                sx={{
+                    width: "100%",
+                    display: "flex",
+                    justifyContent: "center",
+                    alignItems: "center",
+                    minHeight: "150px",
+                    padding: 2
+                }}
+            >
+                <Box
+                    component="img"
+                    src={Logo}
+                    alt={hero?.keys?.logo?.alt}
+                    sx={{
+                        maxWidth: "100%",
+                        maxHeight: "120px",
+                        height: "auto",
+                        objectFit: "contain"
+                    }}
+                />
+            </Box>
         );
     }
 
-    /* Builds the Languages paper */
-    function createLanguages() {
+    /* Builds the Languages body */
+    function createLanguagesBody() {
         return (
-            <Paper sx={{ p: 2, width: "100%", display: "flex" }}>
-                <Stack spacing={1} sx={{ width: "100%" }}>
+            <Grid container spacing={{ xs: 1, sm: 1 }} sx={{ justifyContent: "center", width: "100%" }}>
+                {hero?.values?.languages?.map((language, index) => (
+                    <Grid size={{ xs: 12, sm: 6 }} key={index}>
+                        <Button disabled variant="contained"
+                            sx={{
+                                width: "100%",
+                                textTransform: "none",
+                                backgroundColor: "background.button",
+                                color: "text.default",
+                                fontSize: 16,
+                                display: "flex",
+                                alignItems: "center",
+                                justifyContent: "center",
+                                textAlign: "center",
 
-                    {/* Title*/}
-                    <Typography variant="paperTitle" sx={{ pb: 2 }}>
-                        {hero?.keys?.languages?.title}
-                    </Typography>
-
-                    {/* Language Buttons */}
-                    {hero?.values?.languages?.map((language, index) => (
-
-                            <Button
-                                disabled
-                                key={index}
-                                variant="contained"
-                                sx={{
-                                    width: "100%",
-                                    textTransform: "none",
-                                    backgroundColor: "secondary.main",
+                                "&.Mui-disabled": {
+                                    backgroundColor: "background.button",
                                     color: "text.default",
-                                    "&.Mui-disabled": {
-                                        backgroundColor: "primary.main",
-                                        color: "text.default",
-                                        opacity: 1,
-                                    }}}>
-                                <Typography variant="paperBody" sx={{ fontWeight: "bold" }}>
-                                    {language}
-                                </Typography>
-                            </Button>
-                    ))}
-                </Stack>
-            </Paper>
+                                    opacity: 1,
+                                },
+                            }}
+                        >{language}</Button>
+                    </Grid>
+                ))}
+            </Grid>
         );
     }
 
-    /* Builds the portfolio highlights */
-    function createHighlights() {
+    const contactButtons = {
+        textTransform: "none",
+        backgroundColor: "background.button",
+        color: "text.default",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        textAlign: "center",
+        flex: 1,
+        minWidth: 0,
+        maxHeight: 48,
+        width: '100%',
+        fontSize: 16
+    };
+
+    /* Builds the Contact body */
+    function createContactBody() {
         return (
-            <Paper sx={{ p: 2, width: "100%", height: "100%", display: "flex", boxSizing: "border-box" }}>
-                <Stack direction="row" spacing={2} sx={{ width: "100%", height: "100%" }}>
-                    {[
-                        {
-                            value: Object.keys(projects?.values).length,
-                            label: hero?.keys?.highlights[0]
-                        },
-                        {
-                            value: Object.keys(experiences?.values).length,
-                            label: hero?.keys?.highlights[1]
-                        }
-                    ].map((item, index) => (
-                        <Stack spacing={1} sx={{ height: "100%", flex: 1, minWidth: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <Box sx={{
-                                    width: 52,
-                                    height: 52,
-                                    border: "2px solid",
-                                    borderColor: "primary.main",
-                                    borderRadius: "50%",
-                                    display: "flex",
-                                    alignItems: "center",
-                                    justifyContent: "center",
-                                    backgroundColor: "transparent"
-                                }}>
-                                <Typography variant="paperHighlight">
-                                    {item.value}
-                                </Typography>
-                            </Box>
-
-                            <Typography variant="aboutLabel" sx={{ textAlign: "center" }}>
-                                {item.label}
-                            </Typography>
-                        </Stack>
-                    ))}
-                </Stack>
-            </Paper>
+            <Stack direction={{ xs: "column", sm: "row" }} spacing={{ xs: 1, sm: 1 }} sx={{ justifyContent: "center", alignItems: "center", width: "100%" }}>
+                {/* Email */}
+                <Button onClick={handleCopy} variant="contained" sx={contactButtons}>
+                    {emailCopied ? `✅ ${hero?.keys?.contact?.emailCopied}` : `📧 ${hero?.keys?.contact?.email}`}
+                </Button>
+                {/* LinkedIn */}
+                <Button variant="contained" href={hero?.values?.contact?.linkedin} target="_blank" rel="noopener"
+                    sx={contactButtons}>
+                    🔗 {hero?.keys?.contact?.linkedin}
+                </Button>
+                {/* GitHub */}
+                <Button variant="contained" href={hero?.values?.contact?.github} target="_blank" rel="noopener"
+                    sx={contactButtons}>
+                    🐙 {hero?.keys?.contact?.github}
+                </Button>
+            </Stack>
         );
     }
+
     /*************************** Email Copy Functionality ******************************/
 
     /* Stores email copied state of button */
@@ -258,7 +137,7 @@ export default function Hero() {
     /* Generates email address and copies to clipboard (basic spam protection) */
     const handleCopy = async () => {
         try {
-            const email = [email1, email2].join("@");
+            const email = [hero?.values?.contact?.email1, hero?.values?.contact?.email2].join("@");
             await navigator.clipboard.writeText(email);
             setEmailCopied(true);
             // reset after 2 seconds
@@ -268,93 +147,30 @@ export default function Hero() {
         } catch (err) { }
     };
 
-    /*************************** Page Scroll Functionality (AI Generated) ****************************/
-
-    /* Uses Box IDs to scroll to section */
-    const scrollToSection = (sectionID) => {
-        document.getElementById(sectionID).scrollIntoView({
-            behavior: "smooth",
-            block: "start",
-        })
-    }
-
-    /* Resets active state to "Home" when scrolling to top */
-    useEffect(() => {
-        const navigation = hero?.values?.navigation || {};
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        setActiveSection(entry.target.id);
-                    }
-                });
-            },
-            {
-                threshold: 0.2,
-                rootMargin: "-20% 0px -60% 0px",
-            }
-        );
-
-        Object.keys(navigation).forEach((id) => {
-            if (id === "home") return;
-
-            const element = document.getElementById(id);
-
-            if (element) {
-                observer.observe(element);
-            }
-        });
-
-        const handleScroll = () => {
-            if (window.scrollY < 100) {
-                setActiveSection("home");
-            }
-        };
-
-        window.addEventListener("scroll", handleScroll);
-
-        return () => {
-            observer.disconnect();
-            window.removeEventListener("scroll", handleScroll);
-        };
-    }, [hero?.values?.navigation]);
-
-
-    /* Renders the Hero papers */
     return (
-        <Box
-            sx={{
-                display: "grid",
-                gap: 2,
-                gridTemplateColumns: {
-                    xs: "1fr",
-                    sm: "3fr 2fr",
-                    md: "3fr 6fr minmax(240px, 3fr)",
-                },
-                gridTemplateAreas: {
-                    xs: `"nav" "about" "left"`,
-                    sm: `"nav nav" "about left"`,
-                    md: `"left about nav"`,
-                },
-                alignItems: { xs: "start", md: "stretch" },
-            }}
-        >
-            <Box sx={{ gridArea: "left", display: "flex", flexDirection: "column", gap: 2, minHeight: 0 }}>
-                {createContact()}
-                {createLanguages()}
-                <Box sx={{ flex: 1, minHeight: 0 }}>
-                    {createHighlights()}
-                </Box>
-            </Box>
+        <Box sx={{ flexGrow: 1 }}>
+            <Grid container spacing={2} sx={{ alignItems: "stretch" }}>
+                {/* Left Column */}
+                <Grid size={{ xs: 12, md: 6 }} sx={{ display: "flex" }}>
+                    <HeroPaper
+                        title={hero?.keys?.about?.title}
+                        body={createAboutBody()}
+                        sx={{ flex: 1, minWidth: 0 }}
+                    />
+                </Grid>
 
-            <Box sx={{ gridArea: "nav" }}>
-                {createNavigation()}
-            </Box>
+                {/* Right Column */}
+                <Grid size={{ xs: 12, md: 6 }} sx={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                    {/* Logo */}
+                    <HeroPaper body={createLogoBody()} sx={{ flex: 1, minWidth: 0 }} />
 
-            <Box sx={{ gridArea: "about" }}>
-                {createAbout()}
-            </Box>
+                    {/* Contact */}
+                    <HeroPaper body={createContactBody()} sx={{ minWidth: 0 }} />
+
+                    {/* Languages */}
+                    <HeroPaper body={createLanguagesBody()} sx={{ minWidth: 0 }} />
+                </Grid>
+            </Grid>
         </Box>
     );
 }
