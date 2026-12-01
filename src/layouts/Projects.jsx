@@ -1,11 +1,19 @@
 import { useState } from "react";
-import { Box, Link, Paper, Typography } from "@mui/material";
+import { useMediaQuery, useTheme } from '@mui/material';
+import { Box, Stack, Typography, IconButton } from "@mui/material";
 import { useTranslation } from 'react-i18next';
 
-import ExtendableCard from "../components/ExtendableCard.jsx";
-import CardBodyProjects from "../components/CardBodyProjects.jsx";
+import DesktopCard from "../components/DesktopCard.jsx";
+import MobileCard from "../components/MobileCard.jsx";
+import FilterTag from "../components/FilterTag.jsx";
+import {useMobileNavigation} from "../hooks/useSwipeNavigation.jsx";
 
-/* Builds the Projects tab layout */
+import { AREAS, parserLink} from "../config.jsx";
+
+import ChevronLeftIcon from "@mui/icons-material/ChevronLeft";
+import ChevronRightIcon from "@mui/icons-material/ChevronRight";
+
+/* Builds the Projects section layout */
 export default function Projects() {
 
     /*************************** Localisation ***********************************/
@@ -13,120 +21,253 @@ export default function Projects() {
     /* Allows access to i18next JSON objects */
     const { t } = useTranslation();
 
-    /* Reads JSON tags object */
-    const tagDefinitions = t("tags", { returnObjects: true });
-
-    /* Reads JSON specific label object */
-    const specificLabels = t("projects.keys.specific-labels", { returnObjects: true });
+    /* Reads JSON areas object */
+    const tags = t("areas", { returnObjects: true });
 
     /* Reads JSON projects object */
     const projects = t("projects", { returnObjects: true });
 
-    /*************************** Tag Mapping ******************************/
+    /*************************** Configuration ***********************************/
+
+    /* Allows access to the global theme */
+    const theme = useTheme();
+
+    /* Stores whether layout is mobile or desktop */
+    const isMobile = useMediaQuery(theme.breakpoints.down('sm'));
+
+    /*************************** ProjectTag Mapping ***********************************/
 
     /* Defines tags for projects (e.g. "Digital Forensics") */
     const projectsTags = {
-        "project-1": ["DF", "IR"],
-        "project-2": ["DF", "IR", "SD"],
-        "project-3": ["DF", "IR", "SD"],
-        "project-4": ["PT", "SE"],
-        "project-5": ["PT", "SE"],
-        "project-6": ["PT"],
-        "project-7": ["SE", "IT"],
-        "project-8": ["PT", "DF", "IR"],
+        "project-1": ["DF", "SD"],
+        "project-2": ["DF", "SD"],
+        "project-3": ["PT", "VM"],
+        "project-4": ["DF"],
+        "project-5": ["CG"],
+        "project-6": ["PT", "VM"],
+        "project-7": ["PT", "VM"],
+        "project-8": ["CP"],
+        "project-9": ["GI"],
+        "project-10": ["SA", "GI"],
+        "project-11": ["SA", "GI"],
     };
 
-    /* Creates filtered tag list: {TAG: {label: label, colour: colour}, ...} */
+    /* Maps tag keys to their corresponding objects (tag key + (title & colour)) */
     function mapTags(projectKey) {
         return Object.fromEntries(
-            projectsTags[projectKey]
-                .filter((tagKey) => tagDefinitions[tagKey])
-                .map((tagKey) => [tagKey, tagDefinitions[tagKey]])
+            (projectsTags[projectKey] || [])
+                .filter((tagKey) => tagKey !== "ALL" && tags[tagKey])
+                .map((tagKey) => [
+                    tagKey,
+                    {
+                        ...tags[tagKey],
+                        colour: AREAS[tagKey]?.colour
+                    }
+                ])
         );
     }
 
-    /*************************** Specific Mapping ******************************/
+    /*************************** Filtering **************************************************/
 
-    /* Defines tags for projects (e.g. "Digital Forensics Skills" ) */
-    const projectSpecificLabels = {
-        "project-1": ["DF", "IR"],
-        "project-2": ["DR", "SD"],
-        "project-3": ["DR", "SD"],
-        "project-4": ["PT", "SE"],
-        "project-5": ["PT", "SE"],
-        "project-6": ["PT"],
-        "project-7": ["SE", "IT"],
-        "project-8": ["PT", "DF"],
-    };
+    /* Stores the selected area */
+    const [selectedArea, setSelectedArea] = useState("ALL");
 
-    /* Creates formatted specific list: [{label: label, values: [string]}, ...]*/
-    function mapSpecificEntries(key, specificEntries) {
-        if (specificEntries.length > 0 && !Array.isArray(specificEntries[0])) {
-            specificEntries = [specificEntries];
-        }
-        return projectSpecificLabels[key].map((label, index) => ({
-            label: specificLabels[label] || label,
-            values: specificEntries[index] || [],
-        }));
-    }
+    /* Get all projects */
+    const projectEntries = Object.entries(projects?.values || {});
 
-    /*************************** Expandable Functionality ******************************/
+    /* Counts all projects */
+    const totalProjects = projectEntries.length;
 
-    /* Stores expanded states of cards */
-    const [openProject, setOpenProjects] = useState({});
+    /* Count the projects per tag/area */
+    const areaCounts = Object.fromEntries(
+        Object.keys(tags).map((tagKey) => [
+            tagKey,
+            tagKey === "ALL"
+            ? totalProjects
+            : projectEntries.filter(([projectKey]) =>
+                projectsTags[projectKey]?.includes(tagKey)
+            ).length
+        ])
+    );
 
-    /* Toggles expanded states of cards */
-    const toggle = (key) => {
-        setOpenProjects((prev) => ({
-            ...prev,
-            [key]: !prev[key],
-        }));
-    };
+    /* Filter projects based on selected tags/areas */
+    const filteredProjects = projectEntries.filter(([projectKey]) =>
+        selectedArea === "ALL" ||
+        projectsTags[projectKey]?.includes(selectedArea)
+    );
 
-    /* Creates grid with extendable cards, passes title, tags, header, body, expanded state and click listener */
+    /*************************** Mobile Navigation with Swipe ****************************************/
+
+    /* Determines the total projects per view */
+    const total = filteredProjects.length;
+
+    const {
+        safeIndex,
+        slideDirection,
+        handlePrev,
+        handleNext,
+        handleTouchStart,
+        handleTouchEnd,
+    } = useMobileNavigation(filteredProjects.length, selectedArea);
+
+    /* Renders project cards & outer containers */
     return (
-        <Box sx={{ columnCount: { xs: 1, sm: 1, md: 2 }, columnGap: 1.5 }}>
-            {Object.entries(projects?.values).map(([key, project]) => (
-                <Box key={key} sx={{ breakInside: "avoid", mb: 1.5, }}>
-                    <ExtendableCard
-                        title={project?.title}
-                        tags={mapTags(key)}
-                        remarks={(typeof project?.remark === 'string' && project?.remark?.trim() !== '')
-                            ? (key === "project-3"
-                                ? (
-                                    <Typography variant="body1" sx={{ px: 2, pb: 2, mt: -1, fontSize: '1rem', fontStyle: 'italic', whiteSpace: 'pre-line' }}>
-                                        {project?.remark?.split(project?.linkText)[0]}
-                                        <Link href={project?.link} target="_blank" rel="noopener noreferrer" underline="hover">
-                                            {project?.linkText}
-                                        </Link>
-                                        {project?.remark?.split(project?.linkText)[1]}
-                                    </Typography>
-                                )
-                                : (
-                                    <Typography variant="body1" sx={{ px: 2, pb: 2, mt: -1, fontSize: '1rem', fontStyle: 'italic', whiteSpace: 'pre-line' }}>
-                                        {project?.remark}
-                                    </Typography>
-                                )
-                            )
-                            : undefined
-                        }
-                        header={
-                            <Paper sx={{ p: 2, m: 2 }}>
-                                <Typography variant="body1" sx={{ fontSize: '1rem' }}>
-                                    {project?.summary}
-                                </Typography>
-                            </Paper>
-                        }
-                        body={
-                            <CardBodyProjects
-                                general={project?.general}
-                                specific={mapSpecificEntries(key, project?.specific)}
+        <Stack direction="column" spacing={2}>
+
+            {/* Section Header */}
+            <Stack>
+                <Typography variant="sectionTitle" align="left" sx={{ pt: 4 }}>
+                    {projects?.keys?.title}
+                </Typography>
+                <Typography variant="sectionLabel" align="left" sx={{ pt: 0 }}>
+                    {projects?.keys?.subtitle}
+                </Typography>
+            </Stack>
+
+            {/* Filtering */}
+            <Box sx={{ display: "flex", alignItems: "center", border: "1px solid", borderColor: "text.disabled",
+                    borderRadius: 1, px: 2, py: 1, minWidth: 0 }}>
+                <Typography variant="paperBody" sx={{ flexShrink: 0, mr: 2, whiteSpace: "nowrap" }}>
+                    {projects?.keys?.filter}
+                </Typography>
+
+                <Stack direction="row" spacing={2} sx={{ alignItems: "center", flexWrap: "nowrap", flex: 1, minWidth: 0,
+                        overflowX: "auto", "&::-webkit-scrollbar": { display: "none" }, scrollbarWidth: "none", msOverflowStyle: "none" }}>
+
+                    {Object.entries(tags || {}).map(([tagKey, tag]) => (
+                        <FilterTag
+                            key={tagKey}
+                            label={`${tag.label} (${areaCounts[tagKey] || 0})`}
+                            colour={AREAS[tagKey]?.colour}
+                            selected={selectedArea === tagKey}
+                            onClick={() => setSelectedArea(tagKey)}
+                            sx={{ flexShrink: 0 }}
+                        />
+                    ))}
+                </Stack>
+            </Box>
+
+            {/* Projects */}
+            {isMobile ? (
+                total > 0 && (() => {
+                    const [key, project] = filteredProjects[safeIndex];
+                    return (
+                        <Box key={key} onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}
+                             sx={{
+                                 width: "100%",
+                                 touchAction: "pan-y",
+
+                                 transition: slideDirection
+                                     ? "transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease"
+                                     : "none",
+
+                                 transform: slideDirection
+                                     ? `translate3d(${slideDirection === "left" ? "-50px" : "50px"}, 0, 0)`
+                                     : "translate3d(0, 0, 0)",
+
+                                 opacity: slideDirection ? 0 : 1,
+
+                                 willChange: slideDirection ? "transform, opacity" : "auto",
+                                 backfaceVisibility: "hidden",
+                             }}>
+                            <MobileCard
+                                title={project?.title}
+                                type={project?.type}
+                                date={project?.date}
+                                tags={mapTags(key)}
+                                highlights={project?.highlights}
+                                sublabel={projects?.keys?.sublabel}
+                                parts={project?.parts}
+                                navigation={projects?.keys?.navigation}
+                                skillsTitle={projects?.keys?.skills}
+                                skills={project?.skills}
+                                isEducation={false}
+                                link={
+                                    project?.link
+                                        ? {
+                                            label: project?.link,
+                                            url: parserLink
+                                        }
+                                        : null
+                                }
                             />
-                        }
-                        expanded={openProject[key]}
-                        onClick={() => toggle(key)} />
-                </Box>
-            ))}
-        </Box>
+                        </Box>
+                    );
+                })()
+            ) : (
+                <Stack direction="row" spacing={2} sx={{ alignItems: "stretch",
+                    overflowX: 'auto', pt: 2, '&::-webkit-scrollbar': { display: 'none', }, scrollbarWidth: 'none',
+                    msOverflowStyle: 'none'
+                }}>
+                    {filteredProjects.map(([key, project]) => (
+                        <Box key={key} sx={{ breakInside: "avoid", mb: 1.5, width: { sm: 550, lg: 700 },
+                            minWidth: { sm: 550, lg: 700 }, flexShrink: 0 }}>
+                            <DesktopCard
+                                title={project?.title}
+                                type={project?.type}
+                                date={project?.date}
+                                tags={mapTags(key)}
+                                highlights={project?.highlights}
+                                sublabel={projects?.keys?.sublabel}
+                                parts={project?.parts}
+                                navigation={projects?.keys?.navigation}
+                                skillsTitle={projects?.keys?.skills}
+                                skills={project?.skills}
+                                isEducation={false}
+                                link={
+                                    project?.link
+                                        ? {
+                                            label: project?.link,
+                                            url: parserLink
+                                        }
+                                        : null
+                                }
+                            />
+                        </Box>
+                    ))}
+                </Stack>
+            )}
+
+            {/* Mobile Navigation */}
+            {isMobile && total > 0 && (
+                <Stack direction="row" sx={{ width: "100%", alignItems: "center", justifyContent: "space-between" }}>
+                    <IconButton onClick={handlePrev} disabled={safeIndex === 0}
+                                sx={{
+                                    width: 40,
+                                    height: 40,
+                                    border: "1px solid",
+                                    borderColor: "divider",
+                                    borderRadius: "10px",
+                                    color: "text.primary",
+                                }}>
+                        <ChevronLeftIcon />
+                    </IconButton>
+
+                    <Typography variant="paperSection"
+                                sx={{
+                                    textAlign: "center",
+                                    fontWeight: 600,
+                                    fontVariantNumeric: "tabular-nums",
+                                }}>
+                        {String(safeIndex + 1).padStart(2, "0")}
+                        <Box component="span" sx={{ color: "text.secondary", mx: 0.5 }}>
+                            /
+                        </Box>
+                        {String(total).padStart(2, "0")}
+                    </Typography>
+
+                    <IconButton onClick={handleNext} disabled={safeIndex === total - 1} sx={{
+                        width: 40,
+                        height: 40,
+                        border: "1px solid",
+                        borderColor: "divider",
+                        borderRadius: "10px",
+                        color: "text.primary",
+                    }}>
+                        <ChevronRightIcon />
+                    </IconButton>
+                </Stack>
+            )}
+        </Stack>
     );
 }
